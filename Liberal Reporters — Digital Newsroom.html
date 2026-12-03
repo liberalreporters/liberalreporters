@@ -1,0 +1,2844 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIBERAL REPORTERS | Accurate. Timely. Insightful. — South West Nigeria, National & African News</title>
+  <meta name="description" content="Liberal Reporters is a premier online news and media organisation based in South West Nigeria, delivering accurate, timely and insightful coverage of Lagos, Ogun, Oyo, Osun, Ondo, Ekiti, Nigeria and Africa." />
+  <meta name="keywords" content="Liberal Reporters, Nigeria News, South West Nigeria, Lagos, Ogun, Oyo, Osun, Ondo, Ekiti, Ibadan, Nigerian Politics, Nigerian Economy, African News" />
+  <meta name="author" content="Liberal Reporters Editorial Board" />
+  <meta name="theme-color" content="#0B1F3A" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LIBERAL REPORTERS" />
+  <meta property="og:title" content="LIBERAL REPORTERS — Accurate. Timely. Insightful." />
+  <meta property="og:description" content="Authoritative news, investigative journalism, business intelligence, and regional coverage from South West Nigeria and across Africa." />
+
+  <!-- Google Fonts: Playfair Display (Editorial Serif) & Inter (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B1F3A',
+              light: '#143159',
+              dark: '#071324',
+              card: '#0F2647'
+            },
+            gold: {
+              DEFAULT: '#D4A017',
+              light: '#E6B83A',
+              dark: '#B3850E'
+            },
+            nggreen: {
+              DEFAULT: '#008751',
+              light: '#00A865'
+            },
+            paper: '#F5F6F8'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Editorial Typography & Custom Scrollbar */
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Breaking News Ticker Animation */
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 42s linear infinite;
+    }
+    .ticker-wrapper:hover .ticker-track,
+    .ticker-wrapper:focus-within .ticker-track {
+      animation-play-state: paused;
+    }
+
+    /* Low-Data Mode Styling */
+    body.low-data-mode .editorial-visual {
+      display: none !important;
+    }
+    body.low-data-mode .low-data-banner-card {
+      display: flex !important;
+    }
+
+    /* Article Drop Cap */
+    .article-body p:first-of-type::first-letter {
+      font-family: 'Playfair Display', Georgia, serif;
+      float: left;
+      font-size: 3.6rem;
+      line-height: 0.85;
+      padding-top: 4px;
+      padding-right: 12px;
+      padding-bottom: 4px;
+      font-weight: 800;
+      color: #0B1F3A;
+    }
+    .dark .article-body p:first-of-type::first-letter {
+      color: #D4A017;
+    }
+
+    /* Accessibility Focus Ring */
+    *:focus-visible {
+      outline: 2px solid #D4A017;
+      outline-offset: 2px;
+    }
+
+    /* Subtle Card Lift */
+    .news-card {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .news-card:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Custom thin scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F5F6F8;
+    }
+    .dark ::-webkit-scrollbar-track {
+      background: #071324;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    .dark ::-webkit-scrollbar-thumb {
+      background: #1E3A5F;
+    }
+  </style>
+
+  <!-- Dynamic JSON-LD Schema Container for SEO -->
+  <script id="dynamic-jsonld" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "LIBERAL REPORTERS",
+    "slogan": "Accurate. Timely. Insightful.",
+    "url": "https://liberalreporters.ng",
+    "areaServed": ["South West Nigeria", "Nigeria", "Africa"],
+    "foundingLocation": {
+      "@type": "Place",
+      "name": "Ibadan & Lagos, Nigeria"
+    }
+  }
+  </script>
+</head>
+<body class="bg-paper text-slate-900 dark:bg-navy-dark dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
+
+  <!-- Skip to Main Content (WCAG 2.1 AA) -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-navy focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">
+    Skip to main news content
+  </a>
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-navy text-slate-200 text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center space-x-3 sm:space-x-4">
+        <span id="live-date-wat" class="font-medium text-slate-300">Thursday, December 3, 2026 • Lagos (WAT)</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+          <span class="w-1.5 h-1.5 rounded-full bg-nggreen animate-pulse"></span>
+          South West Bureau Active
+        </span>
+      </div>
+
+      <div class="flex items-center space-x-2 sm:space-x-4">
+        <!-- Low-Data Mode Toggle for Nigerian Mobile Users -->
+        <button id="low-data-toggle" type="button" onclick="toggleLowDataMode()" aria-pressed="false"
+          class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-slate-100 transition text-[11px] font-medium"
+          title="Save mobile data by hiding heavy graphics">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+          <span id="low-data-label">Low-Data: OFF</span>
+        </button>
+
+        <!-- Saved Articles Drawer Trigger -->
+        <button type="button" onclick="openSavedDrawer()"
+          class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-slate-100 transition text-[11px] font-medium">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+          </svg>
+          <span>Saved</span>
+          <span id="saved-count-badge" class="bg-gold text-navy font-bold px-1.5 py-0.2 rounded-full text-[10px]">0</span>
+        </button>
+
+        <a href="#submit-tip" class="hidden sm:inline-block text-gold hover:text-gold-light font-semibold transition">
+          Submit a Tip
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER LEADERBOARD AD SLOT (728x90 Responsive) -->
+  <div class="bg-white dark:bg-navy border-b border-slate-200/80 dark:border-white/10 py-2.5 px-4">
+    <div class="max-w-4xl mx-auto">
+      <div class="relative rounded-lg border border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-card/70 px-4 py-2.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+        <div class="flex items-center gap-3">
+          <span class="text-[10px] uppercase tracking-widest font-bold px-2 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400">Advertisement</span>
+          <div>
+            <p class="text-xs sm:text-sm font-bold text-navy dark:text-white">Odu'a Agro-Industrial & Tech Investment Summit 2027 — Ibadan & Lagos</p>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400">Connecting South West infrastructure, fintech & export innovators. Register early.</p>
+          </div>
+        </div>
+        <a href="#advertise" class="shrink-0 text-xs font-semibold px-3 py-1.5 rounded-md bg-navy text-white dark:bg-gold dark:text-navy hover:opacity-90 transition">
+          Advertise Here →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY MAIN HEADER & NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-navy/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3 gap-3">
+
+        <!-- BRAND LOGO (Bespoke LR Monogram + Wordmark inspired by uploaded emblem) -->
+        <a href="#home" class="flex items-center gap-3 group shrink-0" aria-label="Liberal Reporters Home">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white dark:bg-slate-900 border-[2.5px] border-navy dark:border-gold flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+            <!-- Custom SVG Monogram matching Navy LR + Green Upward Arrow + Gold Rule -->
+            <svg viewBox="0 0 100 100" class="w-9 h-9" aria-hidden="true">
+              <!-- Outer subtle ring -->
+              <circle cx="50" cy="50" r="45" fill="none" stroke="#0B1F3A" stroke-width="4" class="dark:stroke-white"/>
+              <!-- L vertical & horizontal base -->
+              <path d="M27 25 H38 V60 H53 V69 H27 Z" fill="#0B1F3A" class="dark:fill-white"/>
+              <!-- Green accent block on L base -->
+              <rect x="46" y="60" width="7" height="9" fill="#008751"/>
+              <!-- R stem and bowl -->
+              <path d="M53 25 H66 C74 25 79 30 79 38 C79 44 75 48 70 50 L80 69 H68 L59 51 H53 V43 H65 C68 43 70 41 70 38 C70 35 68 33 65 33 H53 Z" fill="#0B1F3A" class="dark:fill-white"/>
+              <!-- Diagonal Green Arrow piercing into R -->
+              <line x1="43" y1="58" x2="62" y2="39" stroke="#008751" stroke-width="3.2" stroke-linecap="round"/>
+              <polygon points="65,36 56,38 63,45" fill="#008751"/>
+              <!-- Gold Underline Rule -->
+              <line x1="25" y1="77" x2="75" y2="77" stroke="#D4A017" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-sans font-extrabold tracking-tight text-lg sm:text-xl leading-none text-navy dark:text-white">
+              LIBERAL <span class="text-gold">REPORTERS</span>
+            </span>
+            <span class="text-[10px] sm:text-[11px] font-semibold tracking-[0.14em] uppercase text-slate-500 dark:text-slate-300 mt-1 border-t border-gold/70 pt-0.5">
+              Accurate. Timely. Insightful.
+            </span>
+          </div>
+        </a>
+
+        <!-- DESKTOP PRIMARY NAVIGATION -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center space-x-1">
+          <a href="#home" data-nav="home" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">Home</a>
+          <a href="#category/news" data-nav="news" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">News</a>
+          <a href="#category/politics" data-nav="politics" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">Politics</a>
+          <a href="#category/business" data-nav="business" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">Business</a>
+          <a href="#category/southwest" data-nav="southwest" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition flex items-center gap-1">
+            <span>South West</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-nggreen"></span>
+          </a>
+          <a href="#opinion" data-nav="opinion" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">Opinion</a>
+          <a href="#category/entertainment" data-nav="entertainment" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">Entertainment</a>
+          <a href="#category/sports" data-nav="sports" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">Sports</a>
+          <a href="#video" data-nav="video" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">Video</a>
+
+          <!-- More Dropdown -->
+          <div class="relative" id="more-dropdown-container">
+            <button type="button" onclick="toggleMoreDropdown()" aria-expanded="false" id="more-dropdown-btn"
+              class="px-2.5 py-2 rounded-lg text-sm font-semibold text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition inline-flex items-center gap-1">
+              <span>More</span>
+              <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div id="more-dropdown-menu" class="hidden absolute right-0 mt-2 w-56 rounded-xl bg-white dark:bg-navy-card shadow-xl border border-slate-200 dark:border-slate-700 py-2 z-50">
+              <a href="#about" class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10">About Liberal Reporters</a>
+              <a href="#team" class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10">Editorial Board & Team</a>
+              <a href="#contact" class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10">Contact Newsroom</a>
+              <a href="#advertise" class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10">Advertise With Us</a>
+              <a href="#submit-tip" class="block px-4 py-2 text-sm font-semibold text-nggreen dark:text-emerald-400 hover:bg-slate-100 dark:hover:bg-white/10">Submit a Story / Tip-off</a>
+              <div class="border-t border-slate-200 dark:border-slate-700 my-1"></div>
+              <a href="#editorial-policy" class="block px-4 py-1.5 text-xs text-slate-500 dark:text-slate-400 hover:text-navy dark:hover:text-white">Editorial Policy</a>
+              <a href="#privacy" class="block px-4 py-1.5 text-xs text-slate-500 dark:text-slate-400 hover:text-navy dark:hover:text-white">Privacy Policy</a>
+              <a href="#terms" class="block px-4 py-1.5 text-xs text-slate-500 dark:text-slate-400 hover:text-navy dark:hover:text-white">Terms of Use</a>
+            </div>
+          </div>
+        </nav>
+
+        <!-- HEADER RIGHT ACTIONS: Live Search, Dark Mode Toggle, Subscribe, Mobile Hamburger -->
+        <div class="flex items-center gap-1.5 sm:gap-2.5">
+          <!-- Search Trigger -->
+          <button type="button" onclick="toggleSearchOverlay()" aria-label="Search articles"
+            class="p-2.5 rounded-lg text-navy dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/10 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </button>
+
+          <!-- Dark Mode Toggle -->
+          <button type="button" onclick="toggleDarkMode()" aria-label="Toggle dark mode"
+            class="p-2.5 rounded-lg text-navy dark:text-gold hover:bg-slate-100 dark:hover:bg-white/10 transition">
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+            </svg>
+          </button>
+
+          <!-- Subscribe Button -->
+          <button type="button" onclick="scrollToNewsletter()"
+            class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-navy hover:bg-navy-light dark:bg-gold dark:hover:bg-gold-light text-white dark:text-navy font-bold text-xs sm:text-sm shadow-sm transition">
+            <span>Subscribe</span>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Open menu" id="mobile-menu-btn"
+            class="xl:hidden p-2.5 rounded-lg text-navy dark:text-white hover:bg-slate-100 dark:hover:bg-white/10 transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- LIVE SEARCH BAR & INSTANT SUGGESTIONS DROPDOWN -->
+      <div id="search-overlay" class="hidden pb-4 border-t border-slate-200 dark:border-slate-800 pt-3">
+        <div class="relative max-w-3xl mx-auto">
+          <form onsubmit="handleSearchSubmit(event)" class="flex items-center gap-2">
+            <div class="relative flex-1">
+              <input type="search" id="live-search-input" oninput="handleLiveSearchInput(this.value)"
+                placeholder="Search Lagos rail, CBN policy, Ibadan, Afrobeats, Super Eagles..."
+                class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-100 dark:bg-navy-card border border-slate-300 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:border-gold focus:bg-white dark:focus:bg-navy" />
+              <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+              </svg>
+            </div>
+            <button type="submit" class="px-5 py-2.5 rounded-xl bg-gold text-navy font-bold text-sm hover:bg-gold-light transition">
+              Search
+            </button>
+            <button type="button" onclick="toggleSearchOverlay()" class="p-2.5 text-slate-500 hover:text-slate-800 dark:hover:text-white" aria-label="Close search">
+              ✕
+            </button>
+          </form>
+          <!-- Instant Autocomplete Suggestions -->
+          <div id="live-search-suggestions" class="hidden mt-2 rounded-xl bg-white dark:bg-navy-card border border-slate-200 dark:border-slate-700 shadow-xl divide-y divide-slate-100 dark:divide-slate-800 overflow-hidden"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white dark:bg-navy border-t border-slate-200 dark:border-slate-800 px-4 pt-3 pb-6 space-y-2 max-h-[82vh] overflow-y-auto">
+      <div class="grid grid-cols-2 gap-2">
+        <a href="#home" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-slate-50 dark:bg-navy-card text-navy dark:text-white">Home</a>
+        <a href="#category/news" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-slate-50 dark:bg-navy-card text-navy dark:text-white">News</a>
+        <a href="#category/politics" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-slate-50 dark:bg-navy-card text-navy dark:text-white">Politics</a>
+        <a href="#category/business" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-slate-50 dark:bg-navy-card text-navy dark:text-white">Business</a>
+        <a href="#category/southwest" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-emerald-50 dark:bg-emerald-950/50 text-nggreen dark:text-emerald-400">South West (6 States)</a>
+        <a href="#opinion" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-slate-50 dark:bg-navy-card text-navy dark:text-white">Opinion & Editorial</a>
+        <a href="#category/entertainment" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-slate-50 dark:bg-navy-card text-navy dark:text-white">Entertainment</a>
+        <a href="#category/sports" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-slate-50 dark:bg-navy-card text-navy dark:text-white">Sports</a>
+        <a href="#video" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-slate-50 dark:bg-navy-card text-navy dark:text-white">Video & Multimedia</a>
+        <a href="#submit-tip" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg font-semibold text-sm bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-gold">Submit a Tip</a>
+      </div>
+      <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex flex-wrap gap-3 text-xs font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" onclick="closeMobileMenu()">About Us</a>
+        <span>•</span>
+        <a href="#team" onclick="closeMobileMenu()">Our Team</a>
+        <span>•</span>
+        <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+        <span>•</span>
+        <a href="#advertise" onclick="closeMobileMenu()">Advertise</a>
+        <span>•</span>
+        <a href="#editorial-policy" onclick="closeMobileMenu()">Editorial Policy</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- BREAKING NEWS TICKER BAR -->
+  <div class="bg-navy-light dark:bg-navy-card text-white border-b border-gold/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center h-10 overflow-hidden">
+      <div class="shrink-0 flex items-center gap-2 pr-3 border-r border-white/20 mr-3">
+        <span class="inline-block w-2 h-2 rounded-full bg-gold animate-ping"></span>
+        <span class="text-[11px] font-extrabold uppercase tracking-wider text-gold">Breaking</span>
+      </div>
+      <div class="ticker-wrapper flex-1 overflow-hidden relative">
+        <div id="breaking-ticker-track" class="ticker-track items-center space-x-10 text-xs sm:text-sm font-medium">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN APPLICATION VIEWPORT (All 13 Pages Render Here Seamlessly) -->
+  <main id="main-content" class="flex-1">
+    <!-- Dynamic SPA View Content -->
+  </main>
+
+  <!-- SAVED ARTICLES / BOOKMARKS SLIDE-OVER DRAWER -->
+  <div id="saved-drawer-backdrop" onclick="closeSavedDrawer()" class="fixed inset-0 bg-black/50 backdrop-blur-xs z-50 hidden"></div>
+  <aside id="saved-drawer" aria-label="Saved Articles" class="fixed top-0 right-0 h-full w-full max-w-md bg-white dark:bg-navy shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col border-l border-slate-200 dark:border-slate-800">
+    <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-navy text-white">
+      <div>
+        <h2 class="font-editorial font-bold text-lg">Saved Reading List</h2>
+        <p class="text-xs text-slate-300">Bookmarked for offline & low-data reading</p>
+      </div>
+      <button type="button" onclick="closeSavedDrawer()" class="p-2 rounded-lg hover:bg-white/10 text-white" aria-label="Close reading list">✕</button>
+    </div>
+    <div id="saved-drawer-list" class="flex-1 overflow-y-auto p-5 space-y-4">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div id="toast-notification" role="status" aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 hidden items-center gap-3 px-4 py-3 rounded-xl bg-navy text-white border border-gold/50 shadow-2xl text-sm font-medium">
+    <span class="w-2 h-2 rounded-full bg-gold"></span>
+    <span id="toast-message">Action completed</span>
+  </div>
+
+  <!-- NEWSLETTER BANNER -->
+  <section id="newsletter-section" class="bg-navy text-white border-t border-gold/30 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-bold uppercase tracking-wider">
+            <span>The Morning Briefing • 6:30 AM WAT</span>
+          </div>
+          <h2 class="font-editorial text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight">
+            South West Nigeria & National Intelligence, Delivered Before Rush Hour.
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+            Join over 85,000 policymakers, business leaders, professionals, and engaged citizens across Lagos, Ibadan, Abeokuta, Osogbo, Akure, Ado-Ekiti, and the diaspora.
+          </p>
+        </div>
+        <div class="lg:col-span-5">
+          <form onsubmit="handleNewsletterSignup(event)" class="bg-white/5 border border-white/15 rounded-2xl p-5 space-y-3">
+            <label for="newsletter-email" class="block text-xs font-semibold uppercase tracking-wider text-gold">
+              Enter your email address
+            </label>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <input type="email" id="newsletter-email" required placeholder="adewale.balogun@example.ng"
+                class="flex-1 px-4 py-3 rounded-xl bg-white text-slate-900 placeholder-slate-400 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-gold" />
+              <button type="submit"
+                class="px-6 py-3 rounded-xl bg-gold hover:bg-gold-light text-navy font-extrabold text-sm transition shrink-0 shadow-md">
+                Subscribe Free
+              </button>
+            </div>
+            <p class="text-[11px] text-slate-400">
+              Zero spam. Unsubscribe in one click. Protected under Nigeria Data Protection Regulation (NDPR).
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPREHENSIVE EDITORIAL FOOTER -->
+  <footer class="bg-navy-dark text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+              <svg viewBox="0 0 100 100" class="w-8 h-8">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="#0B1F3A" stroke-width="5"/>
+                <path d="M27 25 H38 V60 H53 V69 H27 Z" fill="#0B1F3A"/>
+                <rect x="46" y="60" width="7" height="9" fill="#008751"/>
+                <path d="M53 25 H66 C74 25 79 30 79 38 C79 44 75 48 70 50 L80 69 H68 L59 51 H53 V43 H65 C68 43 70 41 70 38 C70 35 68 33 65 33 H53 Z" fill="#0B1F3A"/>
+                <line x1="43" y1="58" x2="62" y2="39" stroke="#008751" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="65,36 56,38 63,45" fill="#008751"/>
+                <line x1="25" y1="77" x2="75" y2="77" stroke="#D4A017" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <span class="font-extrabold text-white tracking-tight text-lg block leading-none">LIBERAL <span class="text-gold">REPORTERS</span></span>
+              <span class="text-[10px] uppercase tracking-widest text-slate-400">Accurate. Timely. Insightful.</span>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            An independent digital newsroom rooted in South West Nigeria, committed to public-interest journalism, accountability, economic literacy, and Pan-African progress.
+          </p>
+          <div class="text-xs text-slate-400 space-y-1">
+            <p><strong class="text-slate-200">Lagos Bureau:</strong> 42 Oba Akran Avenue, Ikeja, Lagos</p>
+            <p><strong class="text-slate-200">Ibadan Headquarters:</strong> 14 Awolowo Avenue, Old Bodija, Ibadan, Oyo State</p>
+            <p><strong class="text-slate-200">Newsdesk:</strong> newsroom@liberalreporters.ng • +234 (0) 809 442 1900</p>
+          </div>
+        </div>
+
+        <!-- Sections Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-gold">Sections</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#category/news" class="hover:text-white transition">National News</a></li>
+            <li><a href="#category/politics" class="hover:text-white transition">Politics & Governance</a></li>
+            <li><a href="#category/business" class="hover:text-white transition">Business & Economy</a></li>
+            <li><a href="#category/security" class="hover:text-white transition">Security & Justice</a></li>
+            <li><a href="#category/education" class="hover:text-white transition">Education & Tech</a></li>
+            <li><a href="#category/health" class="hover:text-white transition">Health & Environment</a></li>
+            <li><a href="#category/entertainment" class="hover:text-white transition">Entertainment & Culture</a></li>
+            <li><a href="#category/sports" class="hover:text-white transition">Sports</a></li>
+          </ul>
+        </div>
+
+        <!-- South West States -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-gold">South West Spotlight</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#category/southwest?state=Lagos" class="hover:text-white transition flex items-center justify-between"><span>Lagos State</span><span class="text-xs text-slate-500">Ikeja • Lekki • Badagry</span></a></li>
+            <li><a href="#category/southwest?state=Ogun" class="hover:text-white transition flex items-center justify-between"><span>Ogun State</span><span class="text-xs text-slate-500">Abeokuta • Sagamu • Ota</span></a></li>
+            <li><a href="#category/southwest?state=Oyo" class="hover:text-white transition flex items-center justify-between"><span>Oyo State</span><span class="text-xs text-slate-500">Ibadan • Ogbomoso • Oyo</span></a></li>
+            <li><a href="#category/southwest?state=Osun" class="hover:text-white transition flex items-center justify-between"><span>Osun State</span><span class="text-xs text-slate-500">Osogbo • Ile-Ife • Ilesa</span></a></li>
+            <li><a href="#category/southwest?state=Ondo" class="hover:text-white transition flex items-center justify-between"><span>Ondo State</span><span class="text-xs text-slate-500">Akure • Ondo • Owo</span></a></li>
+            <li><a href="#category/southwest?state=Ekiti" class="hover:text-white transition flex items-center justify-between"><span>Ekiti State</span><span class="text-xs text-slate-500">Ado-Ekiti • Ikole • Ijero</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Organisation & Standards -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-gold">Organisation</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+            <li><a href="#team" class="hover:text-white transition">Editorial Board & Team</a></li>
+            <li><a href="#opinion" class="hover:text-white transition">Opinion & Columnists</a></li>
+            <li><a href="#video" class="hover:text-white transition">LRTV Video & Multimedia</a></li>
+            <li><a href="#advertise" class="hover:text-white transition">Advertise With Us</a></li>
+            <li><a href="#submit-tip" class="hover:text-white transition text-emerald-400 font-medium">Submit a Story / Tip-off</a></li>
+            <li><a href="#contact" class="hover:text-white transition">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright & Legal Row -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 Liberal Reporters Media Limited. All rights reserved.</p>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#editorial-policy" class="hover:text-gold transition">Editorial Policy</a>
+          <a href="#privacy" class="hover:text-gold transition">Privacy Policy (NDPR)</a>
+          <a href="#terms" class="hover:text-gold transition">Terms of Use</a>
+          <a href="#404" class="hover:text-gold transition">Archive Map</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- APPLICATION DATA & VANILLA JAVASCRIPT ARCHITECTURE -->
+  <script>
+    /**
+     * ============================================================================
+     * LIBERAL REPORTERS — EDITORIAL DATABASE & STATE STORE
+     * Realistic, authentic Nigerian & South West Nigerian journalism dataset
+     * ============================================================================
+     */
+
+    const ARTICLES = [
+      {
+        id: "lr-101",
+        slug: "lagos-red-blue-rail-intermodal-expansion-2026",
+        title: "Lagos Integrates Red and Blue Rail Corridors with 120 Electric Ferry & BRT Feeders",
+        subheadline: "Commuters traveling between Agbado, Marina, and Mile 2 now use a single unified Cowry transit tap, cutting peak-hour gridlock along the Abeokuta Expressway by 38 percent.",
+        category: "South West",
+        subcategory: "Infrastructure",
+        state: "Lagos",
+        author: "Tunde Adeyemi",
+        authorRole: "Lagos Bureau Chief",
+        date: "Dec 3, 2026 • 2 hours ago",
+        readTime: "6 min read",
+        featured: true,
+        trendingRank: 1,
+        visualTheme: "rail",
+        caption: "Commuters boarding an electric rail feeder shuttle at the Marina Intermodal Hub, Lagos Island. Credit: Liberal Reporters Visual Desk",
+        excerpt: "Lagos Metropolitan Area Transport Authority unveils synchronized rail-to-waterway timetables designed to move 1.4 million daily passengers across mainland and island hubs.",
+        body: [
+          "LAGOS — Thousands of early-morning commuters arriving at the Marina and Ikeja rail terminals on Thursday experienced the first full rollout of Lagos State’s synchronized intermodal timetable, linking the Blue and Red Line rail corridors directly to newly commissioned electric ferries and dedicated Bus Rapid Transit (BRT) feeder loops.",
+          "According to operational figures released by the Lagos Metropolitan Area Transport Authority (LAMATA), average journey times from Agbado on the Ogun-Lagos border to Lagos Island have dropped from nearly three hours during peak traffic to 58 minutes.",
+          "Urban transport economists say the integration marks a decisive shift from fragmented road reliance to high-capacity mass transit—a critical requirement for West Africa’s largest commercial megacity.",
+          "At the Oyingbo interchange, traders transporting agricultural produce from Ogun and Oyo states noted that predictable departure intervals have reduced spoilage and transport surcharges.",
+          "However, commuter advocacy groups have urged authorities to expand contactless card top-up kiosks in outer suburbs such as Ikorodu, Alimosho, and Badagry to prevent queue bottlenecks during evening rush hours."
+        ],
+        pullQuote: "“True urban mobility happens when a worker in Agbado or Agege can step off a train and board a ferry at Marina on one fare card without second-guessing the clock.”"
+      },
+      {
+        id: "lr-102",
+        slug: "cbn-holds-monetary-policy-rate-inflation-moderation",
+        title: "CBN Holds Benchmark Rate as Food Harvests in South West Ease Headline Inflation",
+        subheadline: "Monetary Policy Committee cites stronger domestic refining output, improved naira liquidity, and bumper cassava and maize harvests across Oyo, Ogun, and Ondo.",
+        category: "Business",
+        subcategory: "Markets & CBN",
+        state: "National",
+        author: "Funmilayo Ogunleye",
+        authorRole: "Senior Economics Editor",
+        date: "Dec 3, 2026 • 3 hours ago",
+        readTime: "5 min read",
+        featured: false,
+        trendingRank: 2,
+        visualTheme: "finance",
+        caption: "Trading floor indicators and agricultural commodity data reviewed after the Central Bank of Nigeria MPC briefing. Credit: LR Graphics",
+        excerpt: "Analysts in Broad Street, Lagos welcome policy stability as domestic agro-processing hubs begin absorbing higher local grain yields.",
+        body: [
+          "ABUJA / LAGOS — The Central Bank of Nigeria (CBN) has voted to retain its benchmark Monetary Policy Rate following three consecutive months of decelerating food inflation, buoyed by improved dry-season irrigation and expanded agro-processing clusters in the South West.",
+          "Speaking at the post-committee briefing, policymakers highlighted that increased domestic refining capacity and lower diesel haulage costs along the Lagos-Ibadan-Ilorin highway corridor have begun easing wholesale food prices in major urban markets.",
+          "Fixed-income analysts at Broad Street investment houses noted that foreign portfolio inflows into Nigerian Treasury bills have remained steady, supported by transparent FX window settlement.",
+          "Manufacturers Association of Nigeria (MAN) representatives in Ikeja and Agbara industrial estates urged commercial banks to channel lower-cost single-digit credit lines toward small-scale agro-allied processors."
+        ],
+        pullQuote: "“Stability in monetary policy gives manufacturers in Ikeja, Agbara, and Ibadan the visibility needed to lock in 2027 raw material contracts.”"
+      },
+      {
+        id: "lr-103",
+        slug: "ogun-agro-cargo-airport-cold-chain-export-hub",
+        title: "Ogun Agro-Cargo Airport Launches 24-Hour Cold-Chain Export Terminal for Horticulture",
+        subheadline: "Farmers across Remo, Ijebu, and Yewa zones gain direct airfreight access to European and West African fresh produce markets.",
+        category: "South West",
+        subcategory: "Agriculture",
+        state: "Ogun",
+        author: "Segun Olatunji",
+        authorRole: "Abeokuta Correspondent",
+        date: "Dec 3, 2026 • 4 hours ago",
+        readTime: "5 min read",
+        featured: false,
+        trendingRank: 3,
+        visualTheme: "cargo",
+        caption: "Cold-storage logistics bays at the Gateway Agro-Cargo Airport corridor in Iperu-Remo, Ogun State. Credit: LR South West Desk",
+        excerpt: "The new temperature-controlled packhouse eliminates post-harvest losses for perishable vegetables, tropical fruits, and processed cocoa derivatives.",
+        body: [
+          "IPERU-REMO, OGUN — Agricultural cooperatives across Ogun State have begun routing fresh bell peppers, pineapples, and semi-processed cocoa butter through the newly commissioned cold-chain export terminal at the Gateway Agro-Cargo Airport.",
+          "Situated strategically along the Sagamu-Benin Expressway corridor, the facility features solar-hybrid blast chillers and automated customs clearance desks designed to cut export documentation turnaround to under four hours.",
+          "State agricultural officials confirmed that over 14,000 smallholder out-growers in Yewa, Egba, and Ijebu divisions have been onboarded onto digital traceability registries to meet European Union phytosanitary standards."
+        ],
+        pullQuote: "“For decades, South West farmers lost up to 40 percent of perishable harvests on congested highways. Cold-chain airfreight changes the economics of farming.”"
+      },
+      {
+        id: "lr-104",
+        slug: "oyo-ibadan-circular-road-agribusiness-industrial-park",
+        title: "Oyo State Opens Phase One of Ibadan Circular Road & Fasola Agribusiness Industrial Hub",
+        subheadline: "New 32-kilometre expressway segment links Lagos-Ibadan Expressway directly to Moniya dry port and agro-processing clusters.",
+        category: "South West",
+        subcategory: "Governance",
+        state: "Oyo",
+        author: "Adebayo Adeleke",
+        authorRole: "Ibadan Bureau Editor",
+        date: "Dec 3, 2026 • 5 hours ago",
+        readTime: "6 min read",
+        featured: false,
+        trendingRank: 4,
+        visualTheme: "infrastructure",
+        caption: "Aerial engineering view of the Rashidi Ladoja Circular Road interchange connecting Ibadan’s eastern industrial belt. Credit: LR Ibadan",
+        excerpt: "Heavy-duty freight trucks bypassing inner Ibadan metropolis reduce inner-city congestion while unlocking new manufacturing zones.",
+        body: [
+          "IBADAN — Heavy articulated trucks moving goods between Lagos ports and northern Nigeria have begun diverting onto the newly opened eastern stretch of the Ibadan Circular Road, relieving chronic congestion around Iwo Road and Challenge.",
+          "Simultaneously, the Fasola Agribusiness Industrial Hub along the Oyo-Iseyin corridor welcomed six new dairy, cassava starch, and animal feed processing plants backed by public-private partnerships.",
+          "Urban planners in Ibadan noted that linking the Circular Road to the Moniya rail freight terminal positions Oyo State as the primary inland logistics warehouse for the entire South West region."
+        ],
+        pullQuote: "“Ibadan’s geographic advantage as the gateway between coastal ports and the hinterland is finally being matched with modern ring-road infrastructure.”"
+      },
+      {
+        id: "lr-105",
+        slug: "southwest-governors-forum-regional-power-grid-security",
+        title: "South West Governors Unveil Joint Regional Power Grid & Forest Surveillance Compact",
+        subheadline: "Lagos, Ogun, Oyo, Osun, Ondo, and Ekiti commit to interconnected embedded gas-and-solar power rings and unified Amotekun intelligence sharing.",
+        category: "Politics",
+        subcategory: "Regional Integration",
+        state: "South West",
+        author: "Dr. Kehinde Alabi",
+        authorRole: "Political Editor",
+        date: "Dec 2, 2026 • 8 hours ago",
+        readTime: "7 min read",
+        featured: false,
+        trendingRank: 5,
+        visualTheme: "politics",
+        caption: "Delegates arriving for the South West Regional Integration Summit hosted under the DAWN Commission framework. Credit: LR Politics",
+        excerpt: "Leveraging the Electricity Act, the six states establish a regional power market alongside drone-assisted border forest monitoring.",
+        body: [
+          "IBADAN — Governors of the six South West states—Lagos, Ogun, Oyo, Osun, Ondo, and Ekiti—have signed an landmark regional compact establishing an interconnected electricity wheeling framework and a unified security intelligence command.",
+          "Facilitated through the Development Agenda for Western Nigeria (DAWN) Commission, the energy agreement allows industrial clusters in Osogbo, Akure, and Ado-Ekiti to draw excess embedded generation from independent power plants in Lagos and Ogun.",
+          "On security, the states approved joint aerial drone patrols across contiguous forest reserves linking Ondo, Ekiti, Osun, and Oyo boundaries, integrating real-time communication across all six state Amotekun commands."
+        ],
+        pullQuote: "“Regional cooperation is no longer an abstract ideal—it is an economic and security necessity for 50 million residents of the South West.”"
+      },
+      {
+        id: "lr-106",
+        slug: "osun-digital-economy-tech-hub-osogbo-mining-reforms",
+        title: "Osun Rolls Out Digital Land Registry and Youth Software Engineering Fellowships in Osogbo",
+        subheadline: "Automated Certificate of Occupancy portal cuts processing time to 30 days as 2,500 young developers enter paid civic-tech placements.",
+        category: "South West",
+        subcategory: "Tech & Startups",
+        state: "Osun",
+        author: "Bamidele Lawal",
+        authorRole: "Osogbo Correspondent",
+        date: "Dec 2, 2026 • 10 hours ago",
+        readTime: "4 min read",
+        featured: false,
+        visualTheme: "tech",
+        caption: "Software engineering fellows collaborating at the Osogbo Digital Innovation Center. Credit: LR Osun Desk",
+        excerpt: "Reforms in land administration and solid minerals traceability aim to boost investor confidence in Osun’s urban centers.",
+        body: [
+          "OSOGBO — Prospective homeowners and commercial investors in Osun State can now verify land titles and track Certificate of Occupancy applications online following the launch of the Osun Geographic Information Service (OSUN-GIS).",
+          "At the unveiling in Osogbo, state technology officials also inducted 2,500 youths from Ile-Ife, Ilesa, Ede, and Iwo into a 12-month software engineering and data analytics fellowship.",
+          "Simultaneously, the Ministry of Solid Minerals introduced digital biometric licensing for artisanal gold miners in Ijesaland to curb environmental degradation and boost state royalties."
+        ],
+        pullQuote: "“Transparent land titles and a skilled digital workforce are the twin foundations for attracting mid-sized enterprises to Osogbo and Ile-Ife.”"
+      },
+      {
+        id: "lr-107",
+        slug: "ondo-deep-sea-port-cocoa-processing-renaissance",
+        title: "Ondo State Secures $450m Port Access Road Financing as Local Cocoa Grinding Surges",
+        subheadline: "Ilaje coastal corridor infrastructure accelerates while Akure and Ondo town factories shift from raw bean exports to finished chocolate liquor.",
+        category: "South West",
+        subcategory: "Trade & Industry",
+        state: "Ondo",
+        author: "Yemi Akinwumi",
+        authorRole: "Akure Correspondent",
+        date: "Dec 2, 2026 • 12 hours ago",
+        readTime: "5 min read",
+        featured: false,
+        trendingRank: 6,
+        visualTheme: "cargo",
+        caption: "Processed cocoa butter and liquor prepared for export at an agro-industrial plant in Ondo State. Credit: LR Ondo Desk",
+        excerpt: "As Nigeria’s largest cocoa-producing state, Ondo captures higher global value through local processing and coastal logistics.",
+        body: [
+          "AKURE — Infrastructure development around the proposed Ondo Deep Sea Port in Ilaje Local Government Area received a major boost this week with the approval of a dedicated dual-carriage evacuation corridor linking Ore to the Atlantic coastline.",
+          "Meanwhile, cocoa processors in Ondo Town, Idanre, and Akure reported a 28 percent rise in domestic bean grinding over the past two quarters, driven by strong global demand for traceable, deforestation-free West African cocoa.",
+          "Farmer cooperatives in Idanre noted that direct off-take agreements with local factories have shielded growers from middleman price volatility."
+        ],
+        pullQuote: "“Exporting raw cocoa beans exports jobs. Grinding and certifying our cocoa right here in Ondo keeps wealth inside our communities.”"
+      },
+      {
+        id: "lr-108",
+        slug: "ekiti-knowledge-zone-broadband-agro-processing",
+        title: "Ekiti Knowledge Zone Attracts 18 Tech & Research Firms as Statewide Fiber Ring Completes",
+        subheadline: "Ado-Ekiti’s innovation corridor offers uninterrupted power and high-speed connectivity tailored for BPO, edtech, and seed research.",
+        category: "South West",
+        subcategory: "Education & Tech",
+        state: "Ekiti",
+        author: "Kemi Falode",
+        authorRole: "Ado-Ekiti Correspondent",
+        date: "Dec 1, 2026 • 1 day ago",
+        readTime: "5 min read",
+        featured: false,
+        trendingRank: 7,
+        visualTheme: "tech",
+        caption: "Research laboratories and fibre-optic network hub at the Ekiti Knowledge Zone in Ado-Ekiti. Credit: LR Ekiti Desk",
+        excerpt: "Leveraging Ekiti’s high literacy rate and concentration of tertiary institutions, the special economic zone positions Ado-Ekiti as a remote-work hub.",
+        body: [
+          "ADO-EKITI — Eighteen indigenous and international technology, business process outsourcing (BPO), and agricultural biotechnology firms have signed tenancy agreements at the Ekiti Knowledge Zone (EKZ).",
+          "Backed by a newly completed 600-kilometre metro fibre-optic ring across all 16 local government areas, the zone provides dedicated solar-gas hybrid power and tax incentives for knowledge-based enterprises.",
+          "Vice-chancellors from universities in Ado-Ekiti, Oye-Ekiti, and Ikole praised the facility for creating immediate internship and research commercialization pathways for engineering and computer science graduates."
+        ],
+        pullQuote: "“Ekiti’s greatest natural resource has always been human capital. The Knowledge Zone turns academic excellence into exportable digital services.”"
+      },
+      {
+        id: "lr-109",
+        slug: "national-assembly-electoral-act-amendments-diaspora-voting",
+        title: "National Assembly Debates Electronic Results Transmission & Early Voting Safeguards",
+        subheadline: "Civil society groups in Lagos and Abuja demand mandatory real-time biometric accreditation logs ahead of the 2027 general election cycle.",
+        category: "Politics",
+        subcategory: "National Assembly",
+        state: "National",
+        author: "Dr. Kehinde Alabi",
+        authorRole: "Political Editor",
+        date: "Dec 1, 2026 • 1 day ago",
+        readTime: "6 min read",
+        featured: false,
+        trendingRank: 8,
+        visualTheme: "politics",
+        caption: "Public hearing session on Electoral Act reforms at the National Assembly Complex. Credit: LR Abuja Bureau",
+        excerpt: "Lawmakers review proposals to eliminate statutory ambiguities around electronic collation and logistics funding for INEC.",
+        body: [
+          "ABUJA — Debate over targeted amendments to Nigeria’s Electoral Act intensified this week as joint Senate and House committees convened public hearings with election observers, legal scholars, and technology auditors.",
+          "Key proposals include explicit statutory backing for real-time electronic transmission of polling unit results, early voting for essential election workers and security personnel, and unbundling election offences prosecution.",
+          "Election integrity coalitions based in Lagos and Ibadan stressed that early passage of the amendments is vital to give the Independent National Electoral Commission adequate testing windows."
+        ],
+        pullQuote: "“Clarity in the law leaves zero room for post-election litigation gridlock. Every voter deserves certainty on how ballots are counted and transmitted.”"
+      },
+      {
+        id: "lr-110",
+        slug: "ecowas-abidjan-lagos-coastal-highway-border-customs",
+        title: "Seme-Krake Joint Border Post Cuts Freight Clearance to 6 Hours Under ECOWAS Trade Protocol",
+        subheadline: "Single-window digital customs platform boosts cross-border trade between Nigeria, Benin, Togo, Ghana, and Côte d'Ivoire.",
+        category: "News",
+        subcategory: "Pan-African Affairs",
+        state: "National",
+        author: "Chinedu Okafor",
+        authorRole: "West Africa Correspondent",
+        date: "Dec 1, 2026 • 1 day ago",
+        readTime: "5 min read",
+        featured: false,
+        trendingRank: 9,
+        visualTheme: "cargo",
+        caption: "Commercial freight trucks clearing customs at the Seme-Krake Joint Border Post along the Badagry corridor. Credit: LR Regional",
+        excerpt: "Nigerian manufacturers exporting cosmetics, plastics, and packaged foods across West Africa report sharp drops in border delays.",
+        body: [
+          "SEME / BADAGRY — Cross-border traders operating along the Abidjan-Lagos trade corridor have recorded a dramatic drop in transit delays following the full synchronization of Nigerian and Beninese customs platforms at the Seme-Krake Joint Border Post.",
+          "Under the ECOWAS Trade Liberalisation Scheme (ETLS), verified goods manufactured in Ogun and Lagos industrial estates now undergo a single joint inspection rather than duplicate checkpoints.",
+          "Regional trade economists project that smoother coastal highway logistics could expand intra-West African formal trade volumes by 22 percent over the next 18 months."
+        ],
+        pullQuote: "“The Abidjan-Lagos corridor carries over 70 percent of West Africa’s transit trade. Digitizing the border unlocks prosperity for millions.”"
+      },
+      {
+        id: "lr-111",
+        slug: "super-eagles-afcon-qualifiers-ibadan-friendly-squad",
+        title: "Super Eagles Name Home-Based & European Blend Ahead of Decisive Qualifier; Lekan Salami Stadium Upgraded",
+        subheadline: "Three NPFL standouts from Remo Stars and Shooting Stars earn call-ups as NFF inspects newly relaid turf in Ibadan.",
+        category: "Sports",
+        subcategory: "Football",
+        state: "Oyo",
+        author: "Damilola Balogun",
+        authorRole: "Sports Editor",
+        date: "Dec 3, 2026 • 1 hour ago",
+        readTime: "4 min read",
+        featured: false,
+        trendingRank: 10,
+        visualTheme: "sports",
+        caption: "Floodlit pitch inspection at the Lekan Salami Sports Complex, Adamasingba, Ibadan. Credit: LR Sports",
+        excerpt: "South West football fans celebrate strong domestic league representation alongside Nigeria’s European-based stars.",
+        body: [
+          "IBADAN — Nigerian football supporters across the South West are buzzing after the Super Eagles technical crew included three standout Nigeria Premier Football League (NPFL) players from Remo Stars of Ikenne and Shooting Stars Sports Club (3SC) of Ibadan in the latest 25-man squad.",
+          "Meanwhile, Confederation of African Football (CAF) stadium inspectors concluded a two-day assessment of the Lekan Salami Sports Complex in Adamasingba, Ibadan, commending its hybrid turf drainage and upgraded media tribune.",
+          "Sports analysts noted that consistent investment in stadium surfaces in Ikenne, Ibadan, and Lagos is directly elevating the technical tempo of domestic club football."
+        ],
+        pullQuote: "“When domestic league players from Ikenne and Ibadan earn national team spots on merit, every young academy player across Nigeria believes the pathway is real.”"
+      },
+      {
+        id: "lr-112",
+        slug: "afrobeats-lagos-detty-december-creative-economy-tourism",
+        title: "Lagos Creative Economy Projects ₦180bn December Tourism Surge as Live Arenas Expand",
+        subheadline: "From Ikeja theaters to Eko Atlantic concert domes, cultural tourism drives record hotel occupancy and diaspora arrivals.",
+        category: "Entertainment",
+        subcategory: "Music & Culture",
+        state: "Lagos",
+        author: "Zainab Bakare",
+        authorRole: "Arts & Culture Editor",
+        date: "Dec 3, 2026 • 3 hours ago",
+        readTime: "5 min read",
+        featured: false,
+        trendingRank: 11,
+        visualTheme: "culture",
+        caption: "Stage lighting rehearsals ahead of the Lagos Contemporary Arts & Afrobeats Festival. Credit: LR Culture",
+        excerpt: "Hospitality operators, fashion designers, and live sound engineers prepare for one of Africa’s busiest cultural seasons.",
+        body: [
+          "LAGOS — Hotels, short-let apartments, fashion houses, and live event venues across Lagos are reporting over 92 percent advance bookings as December cultural festivals kick off across the metropolis.",
+          "According to a new report by the Lagos Creative Industry Council, music concerts, stage plays at the National Theatre in Iganmu, art exhibitions, and culinary showcases are projected to inject ₦180 billion into the local economy this season.",
+          "Event producers highlighted that improved airport immigration e-gates at Murtala Muhammed International Airport and late-night rail schedules have enhanced visitor confidence."
+        ],
+        pullQuote: "“Lagos in December is no longer just a holiday homecoming—it is a global cultural marketplace powering thousands of creative livelihoods.”"
+      },
+      {
+        id: "lr-113",
+        slug: "community-policing-southwest-highway-patrol-tech",
+        title: "Amotekun & Federal Police Deploy GPS Distress Beacons Along Lagos-Ibadan & Akure-Owo Highways",
+        subheadline: "Solar-powered emergency call pillars and rapid-response patrol units cut emergency response times to under 12 minutes.",
+        category: "Security",
+        subcategory: "Public Safety",
+        state: "South West",
+        author: "Segun Olatunji",
+        authorRole: "Security & Justice Desk",
+        date: "Dec 2, 2026 • 6 hours ago",
+        readTime: "4 min read",
+        featured: false,
+        trendingRank: 12,
+        visualTheme: "security",
+        caption: "Joint highway patrol coordination center monitoring real-time GPS telemetry across South West corridors. Credit: LR Security",
+        excerpt: "Inter-agency intelligence fusion improves commuter safety along major inter-state expressways.",
+        body: [
+          "ABEOKUTA — Inter-state travelers along the Lagos-Ibadan, Sagamu-Ore, and Akure-Owo expressways now have direct access to 45 solar-powered GPS distress pillars linked simultaneously to Nigeria Police command rooms and state Amotekun rapid-response squads.",
+          "Security officials explained that pressing any roadside emergency beacon transmits exact kilometer-marker coordinates and live audio to the nearest patrol vehicle.",
+          "Commercial transport unions in Ibadan, Akure, and Lagos welcomed the installation, noting a marked decline in highway breakdowns turning into security vulnerabilities."
+        ],
+        pullQuote: "“Rapid response depends on accurate location data. Connecting roadside beacons directly to joint patrol units saves lives.”"
+      },
+      {
+        id: "lr-114",
+        slug: "primary-healthcare-health-insurance-southwest-states",
+        title: "Oyo, Lagos & Ekiti Expand State Health Insurance Coverage to 1.8 Million Informal Workers",
+        subheadline: "Market women, artisans, and commercial drivers enroll via micro-payment mobile wallets for maternal and primary care.",
+        category: "Health",
+        subcategory: "Public Health",
+        state: "South West",
+        author: "Dr. Folake Adeosun",
+        authorRole: "Health & Science Correspondent",
+        date: "Dec 1, 2026 • 1 day ago",
+        readTime: "5 min read",
+        featured: false,
+        trendingRank: 13,
+        visualTheme: "health",
+        caption: "Community health officers registering market traders in Bodija, Ibadan under the state health insurance scheme. Credit: LR Health",
+        excerpt: "Flexible weekly micro-premiums via USSD and mobile transfers remove catastrophic out-of-pocket hospital bills.",
+        body: [
+          "IBADAN — Over 1.8 million informal-sector workers across Lagos, Oyo, and Ekiti states have enrolled in state social health insurance schemes following the introduction of flexible ₦250 weekly mobile micro-contributions.",
+          "At Bodija Market in Ibadan and Mile 12 Market in Lagos, mobile enrollment teams registered thousands of traders for comprehensive primary care, antenatal services, and essential medication.",
+          "Public health experts noted that revitalized Primary Healthcare Centres (PHCs) equipped with solar cold-chain vaccine storage have significantly reduced pressure on tertiary teaching hospitals."
+        ],
+        pullQuote: "“Universal health coverage becomes achievable when a market trader can pay small weekly premiums via USSD without disrupting daily working capital.”"
+      },
+      {
+        id: "lr-115",
+        slug: "southwest-technical-colleges-tvet-curriculum-overhaul",
+        title: "South West Technical Colleges Partner with Industry to Train 15,000 Solar & Mechatronics Technicians",
+        subheadline: "Dual-apprenticeship model pairs classroom theory in Osogbo, Abeokuta, and Ado-Ekiti with paid factory floor rotations.",
+        category: "Education",
+        subcategory: "TVET & Skills",
+        state: "South West",
+        author: "Kemi Falode",
+        authorRole: "Education Correspondent",
+        date: "Dec 1, 2026 • 1 day ago",
+        readTime: "4 min read",
+        featured: false,
+        trendingRank: 14,
+        visualTheme: "education",
+        caption: "Technical college students calibrating solar inverter systems during practical workshops. Credit: LR Education",
+        excerpt: "Addressing Nigeria’s acute shortage of certified renewable energy installers and industrial automation technicians.",
+        body: [
+          "ABEOKUTA — Twelve government technical colleges across Ogun, Oyo, Osun, and Ekiti states have launched a standardized dual-apprenticeship curriculum focused on solar PV installation, industrial mechatronics, and CNG vehicle conversion.",
+          "Developed in collaboration with engineering firms and renewable energy associations, the program guarantees six months of paid industrial placement before graduation.",
+          "Education commissioners emphasized that elevating Technical and Vocational Education and Training (TVET) is central to reducing youth underemployment while powering Nigeria’s energy transition."
+        ],
+        pullQuote: "“Our industries do not lack degree holders—they need certified technicians who can maintain automated factory lines and solar mini-grids.”"
+      }
+    ];
+
+    const OPINIONS = [
+      {
+        id: "op-1",
+        articleId: "lr-105",
+        columnist: "Prof. Olusegun Adebayo",
+        role: "Chair, Editorial Board • Former Dean of Political Science, UI",
+        initials: "OA",
+        title: "Why Awolowo’s Regional Integration Blueprint Matters More in 2026 Than Ever",
+        excerpt: "True fiscal federalism begins when neighbouring states pool energy, rail, and agricultural infrastructure rather than waiting on Abuja.",
+        readTime: "6 min read"
+      },
+      {
+        id: "op-2",
+        articleId: "lr-102",
+        columnist: "Adenike Soyinka-Coker",
+        role: "Chief Economic Columnist • Broad Street Analyst",
+        initials: "AS",
+        title: "Beyond Exchange Rate Headlines: Fixing Productivity in the Lagos-Ogun-Oyo Triangle",
+        excerpt: "Monetary tightening alone cannot tame food inflation unless rural feeder roads and cold storage connect farm gates to urban kitchens.",
+        readTime: "5 min read"
+      },
+      {
+        id: "op-3",
+        articleId: "lr-115",
+        columnist: "Babajide Fashola-Ojo",
+        role: "Contributing Editor • Technology & Public Policy",
+        initials: "BF",
+        title: "Nigeria’s Silent Solar Revolution Needs Certified Technicians, Not Just Imported Panels",
+        excerpt: "Every household and SME adopting solar micro-grids across South West Nigeria is creating a multi-billion-naira maintenance economy.",
+        readTime: "5 min read"
+      }
+    ];
+
+    const VIDEOS = [
+      {
+        id: "vid-1",
+        title: "INSIDE LAGOS INTERMODAL: Riding from Agbado to Marina in 58 Minutes",
+        category: "Special Report",
+        duration: "08:42",
+        views: "42.8K views",
+        date: "Dec 3, 2026",
+        summary: "Liberal Reporters’ transport desk tests the newly integrated Red Line, Blue Line, and electric ferry transfer system during morning rush hour.",
+        transcript: "00:00 — Live at Agbado Station at 6:45 AM. Commuters tap their Cowry cards as the morning train departs on schedule. 03:15 — Seamless transfer at Ikeja and Oyingbo hubs. 06:50 — Arriving at Marina Waterfront Terminal."
+      },
+      {
+        id: "vid-2",
+        title: "DOCUMENTARY: How Ogun & Ondo Cocoa Farmers Are Reclaiming Global Value",
+        category: "Business Documentary",
+        duration: "12:15",
+        views: "31.4K views",
+        date: "Dec 2, 2026",
+        summary: "From Idanre hills to Iperu-Remo export terminals, meet the cooperatives and local processors transforming Nigerian cocoa.",
+        transcript: "00:00 — Harvest season in Idanre, Ondo State. 04:20 — Inside a modern cocoa liquor processing plant in Akure. 09:10 — Cold-chain export logistics at Gateway Agro-Cargo Airport."
+      },
+      {
+        id: "vid-3",
+        title: "TOWN HALL IBADAN: Youth, Tech & The Future of South West Governance",
+        category: "LR Town Hall",
+        duration: "18:30",
+        views: "27.9K views",
+        date: "Nov 30, 2026",
+        summary: "Founders, students, and policymakers debate broadband access, technical education, and regional power grids at our Ibadan Town Hall.",
+        transcript: "00:00 — Opening remarks by Liberal Reporters Editor-in-Chief. 07:40 — Panel discussion with software engineers from Osogbo and Ado-Ekiti. 14:15 — Q&A with students from University of Ibadan and OAU."
+      },
+      {
+        id: "vid-4",
+        title: "SPORTS DESK: Inside Shooting Stars & Remo Stars’ Youth Academy Revolution",
+        category: "Sports Feature",
+        duration: "06:54",
+        views: "19.2K views",
+        date: "Nov 28, 2026",
+        summary: "Why South West football clubs are producing the brightest domestic talent for the Super Eagles.",
+        transcript: "00:00 — Morning training session in Ikenne. 03:10 — Interview with academy coaches on sports science and nutrition. 05:20 — Matchday atmosphere at Adamasingba Stadium, Ibadan."
+      }
+    ];
+
+    const TEAM_MEMBERS = [
+      {
+        name: "Adekunle Olanrewaju",
+        role: "Editor-in-Chief & Managing Director",
+        beat: "Editorial Strategy & Investigations",
+        location: "Ibadan & Lagos",
+        initials: "AO",
+        bio: "Veteran journalist with 22 years covering Nigerian governance, constitutional reform, and West African political economy. Former regional correspondent and recipient of the Nigerian Media Merit Award."
+      },
+      {
+        name: "Funmilayo Ogunleye",
+        role: "Deputy Editor-in-Chief (Business & Economy)",
+        beat: "Macroeconomics, CBN & Capital Markets",
+        location: "Lagos Bureau",
+        initials: "FO",
+        bio: "Financial journalist and policy analyst specializing in monetary policy, industrial corridors, agribusiness, and sub-national fiscal sustainability."
+      },
+      {
+        name: "Tunde Adeyemi",
+        role: "Lagos Bureau Chief",
+        beat: "Urban Infrastructure, Transport & Civic Affairs",
+        location: "Ikeja, Lagos",
+        initials: "TA",
+        bio: "Leads a 14-reporter metro desk tracking urban planning, maritime trade, housing, and local government accountability across Lagos State."
+      },
+      {
+        name: "Adebayo Adeleke",
+        role: "Oyo & Regional Desk Editor",
+        beat: "South West Integration & Agribusiness",
+        location: "Bodija, Ibadan",
+        initials: "AA",
+        bio: "Coordinates coverage across Oyo, Osun, Ondo, and Ekiti states, focusing on regional economic integration, education, and rural development."
+      },
+      {
+        name: "Dr. Kehinde Alabi",
+        role: "Senior Political & National Assembly Editor",
+        beat: "National Politics, Judiciary & Elections",
+        location: "Abuja & Ibadan",
+        initials: "KA",
+        bio: "Holds a doctorate in Legislative Studies; leads Liberal Reporters’ fact-checking unit and electoral reform coverage."
+      },
+      {
+        name: "Zainab Bakare",
+        role: "Arts, Culture & Multimedia Editor",
+        beat: "Creative Economy, Nollywood & LRTV",
+        location: "Lagos Bureau",
+        initials: "ZB",
+        bio: "Directs video documentaries, podcasts, and cultural journalism chronicling Afrobeats, Yoruba heritage, literature, and contemporary African cinema."
+      }
+    ];
+
+    /**
+     * ============================================================================
+     * APPLICATION STATE (Persisted in localStorage)
+     * ============================================================================
+     */
+    const STATE = {
+      bookmarks: JSON.parse(localStorage.getItem("lr_bookmarks") || '["lr-101","lr-105"]'),
+      lowData: localStorage.getItem("lr_low_data") === "true",
+      darkMode: localStorage.getItem("lr_dark_mode") === "true",
+      activeSwState: "All",
+      activeCategoryFilter: "All",
+      visibleCategoryCount: 6,
+      articleFontSize: 18,
+      activeVideoId: "vid-1",
+      comments: JSON.parse(localStorage.getItem("lr_comments") || JSON.stringify({
+        "lr-101": [
+          {
+            name: "Engr. Biodun Akinola (Ikeja)",
+            time: "45 mins ago",
+            text: "Used the Agbado-Ikeja-Marina connection this morning. For the first time in 10 years, I arrived at Broad Street before 8:00 AM without stress. Kudos to the engineering teams."
+          },
+          {
+            name: "Mrs. Mojisola Adeyinka (Yaba)",
+            time: "28 mins ago",
+            text: "Great investigative breakdown by Liberal Reporters. Please keep tracking whether they add more Cowry card top-up booths at Oyingbo and Mile 2."
+          }
+        ]
+      }))
+    };
+
+    /**
+     * ============================================================================
+     * INITIALIZATION & THEME / LOW-DATA CONTROLS
+     * ============================================================================
+     */
+    function initApp() {
+      // Apply persisted Dark Mode
+      if (STATE.darkMode) {
+        document.documentElement.classList.add("dark");
+      }
+
+      // Apply persisted Low-Data Mode
+      if (STATE.lowData) {
+        document.body.classList.add("low-data-mode");
+        document.getElementById("low-data-label").textContent = "Low-Data: ON";
+        document.getElementById("low-data-toggle").setAttribute("aria-pressed", "true");
+      }
+
+      // Render Breaking Ticker
+      renderBreakingTicker();
+
+      // Update Saved Badge
+      updateSavedBadge();
+
+      // Close dropdowns on outside click
+      document.addEventListener("click", (e) => {
+        const container = document.getElementById("more-dropdown-container");
+        const menu = document.getElementById("more-dropdown-menu");
+        if (container && menu && !container.contains(e.target)) {
+          menu.classList.add("hidden");
+        }
+      });
+
+      // Listen for hash changes for SPA routing
+      window.addEventListener("hashchange", routeHandler);
+
+      // Initial route render
+      routeHandler();
+    }
+
+    function toggleDarkMode() {
+      STATE.darkMode = !STATE.darkMode;
+      document.documentElement.classList.toggle("dark", STATE.darkMode);
+      localStorage.setItem("lr_dark_mode", STATE.darkMode);
+      showToast(STATE.darkMode ? "Dark Mode enabled for night reading" : "Light Mode restored");
+    }
+
+    function toggleLowDataMode() {
+      STATE.lowData = !STATE.lowData;
+      document.body.classList.toggle("low-data-mode", STATE.lowData);
+      localStorage.setItem("lr_low_data", STATE.lowData);
+      const label = document.getElementById("low-data-label");
+      const btn = document.getElementById("low-data-toggle");
+      label.textContent = STATE.lowData ? "Low-Data: ON" : "Low-Data: OFF";
+      btn.setAttribute("aria-pressed", String(STATE.lowData));
+      showToast(STATE.lowData ? "Low-Data Mode ON — Graphics hidden to save mobile data" : "Low-Data Mode OFF — Full visuals restored");
+    }
+
+    function toggleMoreDropdown() {
+      const menu = document.getElementById("more-dropdown-menu");
+      menu.classList.toggle("hidden");
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById("mobile-menu");
+      menu.classList.toggle("hidden");
+    }
+
+    function closeMobileMenu() {
+      document.getElementById("mobile-menu").classList.add("hidden");
+    }
+
+    function toggleSearchOverlay() {
+      const overlay = document.getElementById("search-overlay");
+      overlay.classList.toggle("hidden");
+      if (!overlay.classList.contains("hidden")) {
+        document.getElementById("live-search-input").focus();
+      }
+    }
+
+    function scrollToNewsletter() {
+      document.getElementById("newsletter-section").scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => document.getElementById("newsletter-email").focus(), 400);
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById("toast-notification");
+      const msg = document.getElementById("toast-message");
+      msg.textContent = message;
+      toast.classList.remove("hidden");
+      toast.classList.add("flex");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("flex");
+      }, 3200);
+    }
+
+    /**
+     * ============================================================================
+     * BOOKMARKS / SAVED ARTICLES DRAWER
+     * ============================================================================
+     */
+    function toggleBookmark(articleId, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const idx = STATE.bookmarks.indexOf(articleId);
+      if (idx > -1) {
+        STATE.bookmarks.splice(idx, 1);
+        showToast("Removed from Saved Reading List");
+      } else {
+        STATE.bookmarks.push(articleId);
+        showToast("Saved for later & offline reading");
+      }
+      localStorage.setItem("lr_bookmarks", JSON.stringify(STATE.bookmarks));
+      updateSavedBadge();
+      renderSavedDrawerList();
+      // Re-render current view subtly if needed to update bookmark button icons
+      routeHandler(true);
+    }
+
+    function updateSavedBadge() {
+      document.getElementById("saved-count-badge").textContent = STATE.bookmarks.length;
+    }
+
+    function openSavedDrawer() {
+      renderSavedDrawerList();
+      document.getElementById("saved-drawer-backdrop").classList.remove("hidden");
+      document.getElementById("saved-drawer").classList.remove("translate-x-full");
+    }
+
+    function closeSavedDrawer() {
+      document.getElementById("saved-drawer-backdrop").classList.add("hidden");
+      document.getElementById("saved-drawer").classList.add("translate-x-full");
+    }
+
+    function renderSavedDrawerList() {
+      const container = document.getElementById("saved-drawer-list");
+      const savedArticles = ARTICLES.filter(a => STATE.bookmarks.includes(a.id));
+      if (savedArticles.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 px-4">
+            <p class="font-editorial text-lg font-bold text-navy dark:text-white mb-2">No saved stories yet</p>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Tap the bookmark icon on any Liberal Reporters article to save it here for quick low-data reading.</p>
+          </div>
+        `;
+        return;
+      }
+      container.innerHTML = savedArticles.map(art => `
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-navy-card border border-slate-200 dark:border-slate-700 space-y-2">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-bold uppercase tracking-wider text-nggreen dark:text-emerald-400">${art.category}</span>
+            <button type="button" onclick="toggleBookmark('${art.id}')" class="text-red-500 hover:underline font-medium">Remove</button>
+          </div>
+          <a href="#article/${art.slug}" onclick="closeSavedDrawer()" class="block font-editorial font-bold text-base text-navy dark:text-white hover:text-gold transition leading-snug">
+            ${art.title}
+          </a>
+          <p class="text-xs text-slate-500 dark:text-slate-400">${art.author} • ${art.readTime}</p>
+        </div>
+      `).join("");
+    }
+
+    /**
+     * ============================================================================
+     * BREAKING TICKER & LIVE SEARCH
+     * ============================================================================
+     */
+    function renderBreakingTicker() {
+      const items = ARTICLES.slice(0, 6);
+      const track = document.getElementById("breaking-ticker-track");
+      const html = items.map(a => `
+        <a href="#article/${a.slug}" class="inline-flex items-center gap-2 hover:text-gold transition">
+          <span class="px-1.5 py-0.5 rounded bg-white/10 text-[10px] font-bold uppercase text-gold">${a.state}</span>
+          <span>${a.title}</span>
+        </a>
+      `).join(`<span class="text-gold/50">•</span>`);
+      // Duplicate for seamless continuous scroll
+      track.innerHTML = html + `<span class="text-gold/50">•</span>` + html;
+    }
+
+    function handleLiveSearchInput(query) {
+      const box = document.getElementById("live-search-suggestions");
+      const q = query.trim().toLowerCase();
+      if (q.length < 2) {
+        box.classList.add("hidden");
+        return;
+      }
+      const matches = ARTICLES.filter(a =>
+        a.title.toLowerCase().includes(q) ||
+        a.excerpt.toLowerCase().includes(q) ||
+        a.state.toLowerCase().includes(q) ||
+        a.category.toLowerCase().includes(q)
+      ).slice(0, 5);
+
+      if (matches.length === 0) {
+        box.innerHTML = `<div class="p-4 text-sm text-slate-500">No instant matches for "<strong>${escapeHtml(query)}</strong>". Press Enter for full archive search.</div>`;
+      } else {
+        box.innerHTML = matches.map(m => `
+          <a href="#article/${m.slug}" onclick="toggleSearchOverlay()" class="flex items-start justify-between gap-3 p-3.5 hover:bg-slate-50 dark:hover:bg-white/5 transition">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-nggreen dark:text-emerald-400">${m.category} • ${m.state}</span>
+              <p class="font-editorial font-bold text-sm text-navy dark:text-white leading-snug">${m.title}</p>
+            </div>
+            <span class="text-xs text-slate-400 shrink-0">${m.readTime}</span>
+          </a>
+        `).join("") + `
+          <a href="#search?q=${encodeURIComponent(query)}" onclick="toggleSearchOverlay()" class="block text-center py-2.5 text-xs font-bold bg-slate-50 dark:bg-navy text-navy dark:text-gold hover:underline">
+            View all search results for "${escapeHtml(query)}" →
+          </a>
+        `;
+      }
+      box.classList.remove("hidden");
+    }
+
+    function handleSearchSubmit(e) {
+      e.preventDefault();
+      const q = document.getElementById("live-search-input").value.trim();
+      toggleSearchOverlay();
+      window.location.hash = `#search?q=${encodeURIComponent(q)}`;
+    }
+
+    /**
+     * ============================================================================
+     * BESPOKE EDITORIAL SVG ARTWORK GENERATOR
+     * Zero external broken image links; fast, crisp, low-data friendly visuals
+     * ============================================================================
+     */
+    function renderEditorialVisual(theme, label, aspectClass = "aspect-video") {
+      const palettes = {
+        rail: { bg1: "#0B1F3A", bg2: "#163A6B", accent: "#D4A017", badge: "INFRASTRUCTURE & TRANSIT" },
+        finance: { bg1: "#09261D", bg2: "#0B1F3A", accent: "#008751", badge: "MARKETS & ECONOMY" },
+        cargo: { bg1: "#142B47", bg2: "#0B1F3A", accent: "#D4A017", badge: "TRADE & LOGISTICS" },
+        infrastructure: { bg1: "#0B1F3A", bg2: "#1E3A5F", accent: "#008751", badge: "REGIONAL DEVELOPMENT" },
+        politics: { bg1: "#0B1F3A", bg2: "#221C35", accent: "#D4A017", badge: "GOVERNANCE & POLICY" },
+        tech: { bg1: "#07192E", bg2: "#004D36", accent: "#00A865", badge: "DIGITAL & INNOVATION" },
+        sports: { bg1: "#004D2E", bg2: "#0B1F3A", accent: "#D4A017", badge: "NIGERIAN SPORTS" },
+        culture: { bg1: "#2A1635", bg2: "#0B1F3A", accent: "#D4A017", badge: "CULTURE & CREATIVE" },
+        security: { bg1: "#0B1F3A", bg2: "#2C1818", accent: "#D4A017", badge: "SECURITY & JUSTICE" },
+        health: { bg1: "#08332C", bg2: "#0B1F3A", accent: "#00A865", badge: "PUBLIC HEALTH" },
+        education: { bg1: "#102A4C", bg2: "#0B1F3A", accent: "#D4A017", badge: "EDUCATION & SKILLS" }
+      };
+      const p = palettes[theme] || palettes.rail;
+
+      return `
+        <!-- Full Graphic Visual (Hidden automatically in Low-Data Mode) -->
+        <div class="editorial-visual relative ${aspectClass} w-full overflow-hidden rounded-xl bg-navy select-none">
+          <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" class="w-full h-full">
+            <defs>
+              <linearGradient id="grad-${theme}" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="${p.bg1}"/>
+                <stop offset="100%" stop-color="${p.bg2}"/>
+              </linearGradient>
+              <pattern id="grid-${theme}" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="800" height="450" fill="url(#grad-${theme})"/>
+            <rect width="800" height="450" fill="url(#grid-${theme})"/>
+            <!-- Geometric Editorial Motif -->
+            <circle cx="670" cy="110" r="140" fill="${p.accent}" fill-opacity="0.14"/>
+            <circle cx="670" cy="110" r="85" fill="none" stroke="${p.accent}" stroke-opacity="0.35" stroke-width="2"/>
+            <path d="M0 370 Q 260 290, 520 350 T 800 300 L 800 450 L 0 450 Z" fill="rgba(255,255,255,0.05)"/>
+            <line x1="48" y1="365" x2="220" y2="365" stroke="#D4A017" stroke-width="5" stroke-linecap="round"/>
+            <!-- Subtle LR Watermark -->
+            <text x="48" y="64" fill="rgba(255,255,255,0.75)" font-family="Inter, sans-serif" font-weight="800" font-size="16" letter-spacing="3">LIBERAL REPORTERS</text>
+            <text x="48" y="345" fill="#FFFFFF" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="26">${escapeHtml((label || p.badge).slice(0, 44))}</text>
+          </svg>
+        </div>
+        <!-- Low-Data Mode Typographic Substitute -->
+        <div class="low-data-banner-card hidden items-center justify-between px-3.5 py-2.5 rounded-lg bg-slate-100 dark:bg-navy border border-slate-200 dark:border-slate-700 text-xs">
+          <span class="font-bold uppercase tracking-wider text-navy dark:text-gold">${p.badge}</span>
+          <span class="text-slate-500">Image hidden (Low-Data Mode)</span>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * REUSABLE ARTICLE CARD COMPONENT
+     * ============================================================================
+     */
+    function renderArticleCard(article, compact = false) {
+      const isSaved = STATE.bookmarks.includes(article.id);
+      return `
+        <article class="news-card group bg-white dark:bg-navy-card rounded-2xl border border-slate-200/90 dark:border-slate-800 overflow-hidden shadow-xs hover:shadow-md flex flex-col justify-between">
+          <div>
+            ${!compact ? `
+              <a href="#article/${article.slug}" class="block p-3 pb-0">
+                ${renderEditorialVisual(article.visualTheme, article.state + " • " + article.subcategory)}
+              </a>
+            ` : ""}
+            <div class="p-5">
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <a href="#category/${article.category.toLowerCase().replace(/\s+/g, '')}"
+                     class="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-navy/5 dark:bg-white/10 text-navy dark:text-gold hover:bg-gold hover:text-navy transition">
+                    ${article.category}
+                  </a>
+                  ${article.state && article.state !== "National" ? `
+                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-nggreen dark:text-emerald-400">
+                      ${article.state}
+                    </span>
+                  ` : ""}
+                </div>
+                <button type="button" onclick="toggleBookmark('${article.id}', event)"
+                  aria-label="${isSaved ? 'Remove bookmark' : 'Save article'}"
+                  title="${isSaved ? 'Saved' : 'Save for later'}"
+                  class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 transition ${isSaved ? 'text-gold' : 'text-slate-400'}">
+                  <svg class="w-4 h-4" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+                  </svg>
+                </button>
+              </div>
+
+              <h3 class="font-editorial font-bold ${compact ? 'text-lg' : 'text-xl'} text-navy dark:text-white group-hover:text-gold transition leading-snug mb-2">
+                <a href="#article/${article.slug}">${article.title}</a>
+              </h3>
+
+              <p class="text-sm text-slate-600 dark:text-slate-300 line-clamp-2 leading-relaxed">
+                ${article.excerpt}
+              </p>
+            </div>
+          </div>
+
+          <div class="px-5 py-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+            <span class="font-semibold text-slate-700 dark:text-slate-300">${article.author}</span>
+            <span>${article.readTime}</span>
+          </div>
+        </article>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * REUSABLE TRENDING SIDEBAR & MPU AD COMPONENT
+     * ============================================================================
+     */
+    function renderTrendingSidebar() {
+      const trending = [...ARTICLES].sort((a, b) => a.trendingRank - b.trendingRank).slice(0, 5);
+      return `
+        <aside aria-label="Trending and Most Read" class="space-y-8">
+          <!-- Most Read Box -->
+          <div class="bg-white dark:bg-navy-card rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-xs">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b-2 border-navy dark:border-gold">
+              <h2 class="font-editorial font-bold text-xl text-navy dark:text-white">Most Read Today</h2>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-nggreen dark:text-emerald-400">South West & NG</span>
+            </div>
+            <ol class="divide-y divide-slate-100 dark:divide-slate-800">
+              ${trending.map((item, index) => `
+                <li class="py-3.5 first:pt-0 last:pb-0 flex items-start gap-3.5 group">
+                  <span class="font-editorial font-extrabold text-2xl leading-none text-gold/80 group-hover:text-gold select-none">
+                    0${index + 1}
+                  </span>
+                  <div class="space-y-1">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">${item.category} • ${item.state}</span>
+                    <a href="#article/${item.slug}" class="block font-editorial font-bold text-sm sm:text-[15px] text-navy dark:text-slate-100 group-hover:text-gold transition leading-snug">
+                      ${item.title}
+                    </a>
+                  </div>
+                </li>
+              `).join("")}
+            </ol>
+          </div>
+
+          <!-- Sidebar Ad Slot (300x250 MPU) -->
+          <div class="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-card/60 p-5 text-center space-y-3">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-500">Sponsored • 300×250</span>
+            <div class="p-4 rounded-xl bg-navy text-white space-y-2">
+              <p class="text-xs uppercase tracking-widest text-gold font-bold">Heritage Microfinance & SME</p>
+              <h3 class="font-editorial text-lg font-bold">Working Capital for South West Traders & Agro-Processors</h3>
+              <p class="text-xs text-slate-300">Fast 48-hour disbursement across Ibadan, Ikeja, Abeokuta, Osogbo & Akure.</p>
+              <a href="#advertise" class="inline-block mt-2 px-4 py-2 rounded-lg bg-gold text-navy font-bold text-xs hover:bg-gold-light transition">
+                Learn More
+              </a>
+            </div>
+          </div>
+
+          <!-- Citizen Tip-Off Callout -->
+          <div class="rounded-2xl bg-emerald-950 text-white p-6 border border-nggreen/50 space-y-3">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>Confidential Newsdesk</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold">Witnessed News in Your Community?</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Send verified photos, public-interest tips, or local governance reports securely to our Ibadan and Lagos investigative editors.
+            </p>
+            <a href="#submit-tip" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-nggreen hover:bg-nggreen-light text-white font-bold text-xs transition">
+              <span>Submit a Story / Tip-off →</span>
+            </a>
+          </div>
+        </aside>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 1: HOME VIEW
+     * ============================================================================
+     */
+    function renderHomePage() {
+      const lead = ARTICLES[0];
+      const secondary = ARTICLES.slice(1, 5);
+      const latestFeed = ARTICLES.slice(5, 11);
+      const swStates = ["All", "Lagos", "Ogun", "Oyo", "Osun", "Ondo", "Ekiti"];
+      const swArticles = ARTICLES.filter(a =>
+        STATE.activeSwState === "All"
+          ? ["Lagos", "Ogun", "Oyo", "Osun", "Ondo", "Ekiti"].includes(a.state)
+          : a.state === STATE.activeSwState
+      ).slice(0, 6);
+
+      const sectionCategories = ["Politics", "Business", "Security", "Education", "Health", "Entertainment", "Sports"];
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-14">
+
+          <!-- HERO EDITORIAL GRID (1 Lead Story + 4 Secondary Stories) -->
+          <section aria-label="Top Stories">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+              <!-- Lead Story (7 Cols) -->
+              <article class="lg:col-span-7 bg-white dark:bg-navy-card rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm flex flex-col justify-between">
+                <div>
+                  <a href="#article/${lead.slug}" class="block p-4 pb-0">
+                    ${renderEditorialVisual(lead.visualTheme, "LEAD STORY • " + lead.state.toUpperCase())}
+                  </a>
+                  <div class="p-6 sm:p-7">
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                      <div class="flex items-center gap-2">
+                        <span class="px-3 py-1 rounded-md bg-navy text-gold text-xs font-extrabold uppercase tracking-wider">Lead Story</span>
+                        <span class="px-2.5 py-1 rounded-md bg-emerald-50 dark:bg-emerald-950 text-nggreen dark:text-emerald-400 text-xs font-bold">${lead.state}</span>
+                      </div>
+                      <button type="button" onclick="toggleBookmark('${lead.id}', event)" class="text-xs font-semibold inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-gold transition">
+                        <span>${STATE.bookmarks.includes(lead.id) ? '★ Saved' : '☆ Save'}</span>
+                      </button>
+                    </div>
+                    <h1 class="font-editorial font-extrabold text-2xl sm:text-3xl lg:text-[34px] text-navy dark:text-white leading-tight mb-3 hover:text-gold transition">
+                      <a href="#article/${lead.slug}">${lead.title}</a>
+                    </h1>
+                    <p class="text-slate-600 dark:text-slate-300 text-base sm:text-[17px] leading-relaxed mb-4">
+                      ${lead.subheadline}
+                    </p>
+                  </div>
+                </div>
+                <div class="px-6 sm:px-7 py-4 bg-slate-50 dark:bg-navy/60 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                  <span>By <strong class="text-navy dark:text-white">${lead.author}</strong> (${lead.authorRole})</span>
+                  <span>${lead.date} • ${lead.readTime}</span>
+                </div>
+              </article>
+
+              <!-- 4 Secondary Stories (5 Cols) -->
+              <div class="lg:col-span-5 flex flex-col justify-between gap-4">
+                ${secondary.map(story => `
+                  <article class="news-card bg-white dark:bg-navy-card rounded-xl border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-xs flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between gap-2 mb-1.5">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-nggreen dark:text-emerald-400">
+                          ${story.category} • ${story.state}
+                        </span>
+                        <span class="text-[11px] text-slate-400">${story.readTime}</span>
+                      </div>
+                      <h2 class="font-editorial font-bold text-lg text-navy dark:text-white hover:text-gold transition leading-snug mb-1.5">
+                        <a href="#article/${story.slug}">${story.title}</a>
+                      </h2>
+                      <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-2">
+                        ${story.excerpt}
+                      </p>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-100 dark:border-slate-800/70 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+                      <span>By <strong class="text-slate-700 dark:text-slate-200">${story.author}</strong></span>
+                      <button type="button" onclick="toggleBookmark('${story.id}', event)" class="font-semibold hover:text-gold">
+                        ${STATE.bookmarks.includes(story.id) ? '★ Saved' : '☆ Save'}
+                      </button>
+                    </div>
+                  </article>
+                `).join("")}
+              </div>
+            </div>
+          </section>
+
+          <!-- SOUTH WEST SPOTLIGHT INTERACTIVE MODULE (All 6 States) -->
+          <section aria-label="South West Nigeria Spotlight" class="bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-slate-200 dark:border-slate-800">
+              <div>
+                <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-nggreen dark:text-emerald-400 mb-1">
+                  <span class="w-2 h-2 rounded-full bg-nggreen"></span>
+                  <span>Regional Bureau Coverage</span>
+                </div>
+                <h2 class="font-editorial font-extrabold text-2xl sm:text-3xl text-navy dark:text-white">
+                  South West Spotlight
+                </h2>
+                <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">
+                  Dedicated reporting from our correspondents across Lagos, Ogun, Oyo, Osun, Ondo, and Ekiti states.
+                </p>
+              </div>
+
+              <!-- Interactive 6-State Filter Pills -->
+              <div role="tablist" aria-label="Filter South West stories by state" class="flex flex-wrap gap-2">
+                ${swStates.map(st => `
+                  <button type="button" onclick="setHomeSwState('${st}')"
+                    class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition ${
+                      STATE.activeSwState === st
+                        ? 'bg-navy text-gold dark:bg-gold dark:text-navy shadow-xs'
+                        : 'bg-slate-100 dark:bg-navy text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-white/10'
+                    }">
+                    ${st === "All" ? "All 6 States" : st}
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+              ${swArticles.map(art => renderArticleCard(art)).join("")}
+            </div>
+
+            <div class="mt-6 text-right">
+              <a href="#category/southwest" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy dark:text-gold hover:underline">
+                <span>Explore Full South West Archive</span>
+                <span>→</span>
+              </a>
+            </div>
+          </section>
+
+          <!-- LATEST NEWS FEED + TRENDING SIDEBAR -->
+          <section aria-label="Latest News and Trending" class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-8 space-y-6">
+              <div class="flex items-center justify-between border-b-2 border-navy dark:border-gold pb-3">
+                <h2 class="font-editorial font-extrabold text-2xl text-navy dark:text-white">Latest Dispatches</h2>
+                <a href="#category/news" class="text-xs font-bold uppercase tracking-wider text-navy dark:text-gold hover:underline">All News →</a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                ${latestFeed.map(art => renderArticleCard(art)).join("")}
+              </div>
+            </div>
+
+            <div class="lg:col-span-4">
+              ${renderTrendingSidebar()}
+            </div>
+          </section>
+
+          <!-- OPINION & EDITORIALS STRIP -->
+          <section aria-label="Opinion and Editorials" class="bg-navy text-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-gold/30">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/15">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-widest text-gold">Voices & Perspectives</span>
+                <h2 class="font-editorial font-extrabold text-2xl sm:text-3xl text-white mt-1">Opinion & Editorial Board</h2>
+              </div>
+              <a href="#opinion" class="text-sm font-bold text-gold hover:underline">Read All Columns →</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+              ${OPINIONS.map(op => {
+                const linked = ARTICLES.find(a => a.id === op.articleId) || ARTICLES[0];
+                return `
+                  <article class="bg-white/5 hover:bg-white/10 transition rounded-2xl p-6 border border-white/10 flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                      <div class="flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-full bg-gold text-navy font-extrabold flex items-center justify-center text-sm shrink-0">
+                          ${op.initials}
+                        </div>
+                        <div>
+                          <p class="font-bold text-sm text-white">${op.columnist}</p>
+                          <p class="text-[11px] text-slate-300 leading-tight">${op.role}</p>
+                        </div>
+                      </div>
+                      <h3 class="font-editorial font-bold text-lg text-gold leading-snug">
+                        <a href="#article/${linked.slug}" class="hover:underline">“${op.title}”</a>
+                      </h3>
+                      <p class="text-sm text-slate-300 leading-relaxed">${op.excerpt}</p>
+                    </div>
+                    <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+                      <span>Editorial Commentary</span>
+                      <span>${op.readTime}</span>
+                    </div>
+                  </article>
+                `;
+              }).join("")}
+            </div>
+          </section>
+
+          <!-- SECTION BLOCKS: Politics, Business, Security, Education, Health, Entertainment, Sports -->
+          <section aria-label="News Sections" class="space-y-10">
+            <div class="border-b-2 border-navy dark:border-gold pb-3 flex items-center justify-between">
+              <h2 class="font-editorial font-extrabold text-2xl text-navy dark:text-white">Across Our Desks</h2>
+              <span class="text-xs text-slate-500 dark:text-slate-400">Curated Beat Coverage</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${sectionCategories.map(cat => {
+                const catStories = ARTICLES.filter(a => a.category.toLowerCase() === cat.toLowerCase());
+                const primary = catStories[0] || ARTICLES[0];
+                return `
+                  <div class="bg-white dark:bg-navy-card rounded-2xl border border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between space-y-4">
+                    <div>
+                      <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200 dark:border-slate-800">
+                        <h3 class="font-extrabold text-sm uppercase tracking-wider text-navy dark:text-gold">${cat}</h3>
+                        <a href="#category/${cat.toLowerCase()}" class="text-xs font-semibold text-nggreen dark:text-emerald-400 hover:underline">More →</a>
+                      </div>
+                      <a href="#article/${primary.slug}" class="block mb-3">
+                        ${renderEditorialVisual(primary.visualTheme, cat.toUpperCase())}
+                      </a>
+                      <h4 class="font-editorial font-bold text-lg text-navy dark:text-white hover:text-gold transition leading-snug mb-2">
+                        <a href="#article/${primary.slug}">${primary.title}</a>
+                      </h4>
+                      <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-2">${primary.excerpt}</p>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 flex items-center justify-between">
+                      <span>${primary.author}</span>
+                      <span>${primary.readTime}</span>
+                    </div>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </section>
+
+          <!-- VIDEO & MULTIMEDIA SHOWCASE -->
+          <section aria-label="LRTV Video and Multimedia" class="bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-slate-200 dark:border-slate-800">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-widest text-nggreen dark:text-emerald-400">LRTV Digital Broadcast</span>
+                <h2 class="font-editorial font-extrabold text-2xl sm:text-3xl text-navy dark:text-white mt-1">Video & Field Documentaries</h2>
+              </div>
+              <a href="#video" class="text-sm font-bold text-navy dark:text-gold hover:underline">Open Full Video Hub →</a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-6">
+              ${VIDEOS.map(vid => `
+                <a href="#video?play=${vid.id}" class="group rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-50 dark:bg-navy flex flex-col justify-between hover:border-gold transition">
+                  <div>
+                    <div class="relative aspect-video bg-navy flex items-center justify-center p-4">
+                      <div class="w-12 h-12 rounded-full bg-gold text-navy flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                        <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                      </div>
+                      <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-white text-[11px] font-bold">${vid.duration}</span>
+                      <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-nggreen text-white text-[10px] font-bold uppercase">${vid.category}</span>
+                    </div>
+                    <div class="p-4">
+                      <h3 class="font-editorial font-bold text-base text-navy dark:text-white group-hover:text-gold transition leading-snug">
+                        ${vid.title}
+                      </h3>
+                    </div>
+                  </div>
+                  <div class="px-4 py-2.5 border-t border-slate-200/70 dark:border-slate-800 text-[11px] text-slate-500 flex justify-between">
+                    <span>${vid.views}</span>
+                    <span>${vid.date}</span>
+                  </div>
+                </a>
+              `).join("")}
+            </div>
+          </section>
+
+        </div>
+      `;
+    }
+
+    function setHomeSwState(stateName) {
+      STATE.activeSwState = stateName;
+      routeHandler(true);
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 2: CATEGORY / SECTION PAGE
+     * ============================================================================
+     */
+    function renderCategoryPage(catSlug, queryParams) {
+      const normalized = catSlug.toLowerCase();
+      const titlesMap = {
+        news: "National & Pan-African News",
+        politics: "Politics & Governance",
+        business: "Business, Markets & Economy",
+        southwest: "South West Nigeria Desk",
+        opinion: "Opinion & Editorials",
+        entertainment: "Entertainment, Arts & Culture",
+        sports: "Sports & Athletics",
+        security: "Security & Justice",
+        education: "Education & Innovation",
+        health: "Health & Environment"
+      };
+
+      const pageTitle = titlesMap[normalized] || (catSlug.charAt(0).toUpperCase() + catSlug.slice(1));
+
+      // Filter base articles
+      let filtered = ARTICLES.filter(a => {
+        if (normalized === "news") return true;
+        if (normalized === "southwest") {
+          return ["Lagos", "Ogun", "Oyo", "Osun", "Ondo", "Ekiti", "South West"].includes(a.state) || a.category.toLowerCase() === "south west";
+        }
+        return a.category.toLowerCase().replace(/\s+/g, "") === normalized;
+      });
+
+      // Sub-tabs (States for South West, Subcategories for others)
+      const subTabs = normalized === "southwest"
+        ? ["All", "Lagos", "Ogun", "Oyo", "Osun", "Ondo", "Ekiti"]
+        : ["All", ...new Set(filtered.map(a => a.subcategory))];
+
+      const requestedState = queryParams.get("state");
+      if (requestedState && subTabs.includes(requestedState)) {
+        STATE.activeCategoryFilter = requestedState;
+      }
+
+      if (STATE.activeCategoryFilter !== "All" && subTabs.includes(STATE.activeCategoryFilter)) {
+        filtered = filtered.filter(a =>
+          normalized === "southwest"
+            ? a.state === STATE.activeCategoryFilter
+            : a.subcategory === STATE.activeCategoryFilter
+        );
+      }
+
+      const visibleArticles = filtered.slice(0, STATE.visibleCategoryCount);
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+          <!-- Category Header -->
+          <div class="bg-white dark:bg-navy-card rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
+            <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-3 flex items-center gap-2">
+              <a href="#home" class="hover:text-navy dark:hover:text-gold">Home</a>
+              <span>/</span>
+              <span class="font-semibold text-navy dark:text-white">${pageTitle}</span>
+            </nav>
+            <h1 class="font-editorial font-extrabold text-3xl sm:text-4xl text-navy dark:text-white">${pageTitle}</h1>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 max-w-3xl">
+              Verified reporting, data-driven analysis, and on-the-ground dispatches from Liberal Reporters correspondents.
+            </p>
+
+            <!-- Subcategory / State Tabs -->
+            <div class="flex flex-wrap gap-2 mt-6 pt-5 border-t border-slate-200 dark:border-slate-800">
+              ${subTabs.map(tab => `
+                <button type="button" onclick="setCategorySubFilter('${tab}')"
+                  class="px-3.5 py-2 rounded-xl text-xs font-bold transition ${
+                    STATE.activeCategoryFilter === tab
+                      ? 'bg-navy text-gold dark:bg-gold dark:text-navy'
+                      : 'bg-slate-100 dark:bg-navy text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-white/10'
+                  }">
+                  ${tab}
+                </button>
+              `).join("")}
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-8 space-y-6">
+              ${visibleArticles.length > 0 ? `
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  ${visibleArticles.map(art => renderArticleCard(art)).join("")}
+                </div>
+              ` : `
+                <div class="bg-white dark:bg-navy-card rounded-2xl p-8 text-center border border-slate-200 dark:border-slate-800">
+                  <p class="font-editorial text-xl font-bold text-navy dark:text-white">No articles in this sub-filter yet</p>
+                  <button type="button" onclick="setCategorySubFilter('All')" class="mt-3 px-4 py-2 rounded-lg bg-navy text-white text-xs font-bold">Show All Stories</button>
+                </div>
+              `}
+
+              ${filtered.length > visibleArticles.length ? `
+                <div class="text-center pt-4">
+                  <button type="button" onclick="loadMoreCategoryArticles()"
+                    class="px-6 py-3 rounded-xl bg-navy hover:bg-navy-light dark:bg-gold dark:text-navy text-white font-bold text-sm transition">
+                    Load More Stories (${filtered.length - visibleArticles.length} remaining)
+                  </button>
+                </div>
+              ` : ""}
+            </div>
+
+            <div class="lg:col-span-4">
+              ${renderTrendingSidebar()}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function setCategorySubFilter(tab) {
+      STATE.activeCategoryFilter = tab;
+      STATE.visibleCategoryCount = 6;
+      routeHandler(true);
+    }
+
+    function loadMoreCategoryArticles() {
+      STATE.visibleCategoryCount += 4;
+      routeHandler(true);
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 3: SINGLE ARTICLE PAGE (With Schema, Font Adjuster, Share, Comments)
+     * ============================================================================
+     */
+    function renderSingleArticlePage(slug) {
+      const article = ARTICLES.find(a => a.slug === slug) || ARTICLES[0];
+      const isSaved = STATE.bookmarks.includes(article.id);
+      const related = ARTICLES.filter(a => a.id !== article.id && (a.category === article.category || a.state === article.state)).slice(0, 3);
+      const moreFromLR = ARTICLES.filter(a => a.id !== article.id).slice(0, 4);
+      const articleComments = STATE.comments[article.id] || [];
+
+      // Inject NewsArticle JSON-LD Schema for SEO
+      injectArticleSchema(article);
+
+      const shareUrl = encodeURIComponent(window.location.href);
+      const shareText = encodeURIComponent(article.title + " — via @LiberalReporters");
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+            <!-- Main Article Column -->
+            <article class="lg:col-span-8 bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 lg:p-10 shadow-xs">
+              <!-- Breadcrumbs -->
+              <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4">
+                <a href="#home" class="hover:text-navy dark:hover:text-gold">Home</a>
+                <span>/</span>
+                <a href="#category/${article.category.toLowerCase().replace(/\s+/g, '')}" class="hover:text-navy dark:hover:text-gold font-semibold">${article.category}</a>
+                <span>/</span>
+                <span class="text-nggreen dark:text-emerald-400 font-bold">${article.state}</span>
+              </nav>
+
+              <!-- Headline & Subheadline -->
+              <h1 class="font-editorial font-extrabold text-2xl sm:text-4xl lg:text-[40px] text-navy dark:text-white leading-tight mb-4">
+                ${article.title}
+              </h1>
+              <p class="text-base sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                ${article.subheadline}
+              </p>
+
+              <!-- Byline, Date, Read Time & Reader Controls -->
+              <div class="py-4 border-y border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-4 mb-6">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-full bg-navy text-gold font-extrabold flex items-center justify-center text-sm">
+                    ${article.author.split(" ").map(n => n[0]).join("").slice(0, 2)}
+                  </div>
+                  <div>
+                    <p class="text-sm font-bold text-navy dark:text-white">By ${article.author}</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">${article.authorRole} • ${article.date} • ${article.readTime}</p>
+                  </div>
+                </div>
+
+                <!-- Font Size & Bookmark Controls -->
+                <div class="flex items-center gap-2">
+                  <div class="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <button type="button" onclick="adjustArticleFont(-1)" aria-label="Decrease text size" class="px-2.5 py-1.5 text-xs font-bold hover:bg-slate-100 dark:hover:bg-white/10">A-</button>
+                    <button type="button" onclick="adjustArticleFont(1)" aria-label="Increase text size" class="px-2.5 py-1.5 text-xs font-bold border-l border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-white/10">A+</button>
+                  </div>
+                  <button type="button" onclick="toggleBookmark('${article.id}', event)"
+                    class="px-3 py-1.5 rounded-lg border text-xs font-bold transition ${
+                      isSaved
+                        ? 'bg-gold/15 border-gold text-navy dark:text-gold'
+                        : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-gold'
+                    }">
+                    ${isSaved ? '★ Saved' : '☆ Save'}
+                  </button>
+                </div>
+              </div>
+
+              <!-- Featured Editorial Image & Caption -->
+              <figure class="mb-8">
+                ${renderEditorialVisual(article.visualTheme, article.state + " • " + article.category)}
+                <figcaption class="mt-2.5 text-xs text-slate-500 dark:text-slate-400 italic">
+                  ${article.caption}
+                </figcaption>
+              </figure>
+
+              <!-- Social Share Bar (WhatsApp, X, Facebook, Telegram, Copy Link) -->
+              <div class="flex flex-wrap items-center gap-2 mb-8 p-3.5 rounded-xl bg-slate-50 dark:bg-navy/70 border border-slate-200/80 dark:border-slate-800">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mr-2">Share Story:</span>
+                <a href="https://api.whatsapp.com/send?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener"
+                   class="px-3 py-1.5 rounded-lg bg-[#25D366] text-white text-xs font-bold hover:opacity-90 transition">WhatsApp</a>
+                <a href="https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}" target="_blank" rel="noopener"
+                   class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold hover:opacity-90 transition">X (Twitter)</a>
+                <a href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener"
+                   class="px-3 py-1.5 rounded-lg bg-[#1877F2] text-white text-xs font-bold hover:opacity-90 transition">Facebook</a>
+                <a href="https://t.me/share/url?url=${shareUrl}&text=${shareText}" target="_blank" rel="noopener"
+                   class="px-3 py-1.5 rounded-lg bg-[#0088CC] text-white text-xs font-bold hover:opacity-90 transition">Telegram</a>
+                <button type="button" onclick="copyArticleLink()"
+                   class="px-3 py-1.5 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-white text-xs font-bold hover:bg-gold hover:text-navy transition">
+                  Copy Link
+                </button>
+              </div>
+
+              <!-- Article Body with Comfortable Reading Size & Pull Quote -->
+              <div id="article-reading-body" style="font-size: ${STATE.articleFontSize}px; line-height: 1.75;" class="article-body space-y-5 text-slate-800 dark:text-slate-200">
+                <p>${article.body[0]}</p>
+                <p>${article.body[1]}</p>
+
+                <!-- Editorial Pull Quote -->
+                <blockquote class="my-8 p-6 rounded-2xl bg-slate-50 dark:bg-navy border-l-4 border-gold">
+                  <p class="font-editorial italic text-xl sm:text-2xl font-bold text-navy dark:text-gold leading-snug">
+                    ${article.pullQuote}
+                  </p>
+                </blockquote>
+
+                <!-- In-Article Ad Slot -->
+                <div class="my-8 p-4 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 bg-slate-50/70 dark:bg-navy/50 flex flex-col sm:flex-row items-center justify-between gap-3">
+                  <div>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Advertisement</span>
+                    <p class="text-sm font-bold text-navy dark:text-white">Reach 1.2M+ Monthly Readers Across South West Nigeria</p>
+                  </div>
+                  <a href="#advertise" class="px-3.5 py-2 rounded-lg bg-navy text-white dark:bg-gold dark:text-navy text-xs font-bold shrink-0">Request Rate Card</a>
+                </div>
+
+                ${article.body.slice(2).map(para => `<p>${para}</p>`).join("")}
+              </div>
+
+              <!-- Editorial Verification Badge -->
+              <div class="mt-10 p-4 rounded-xl bg-emerald-50/80 dark:bg-emerald-950/40 border border-nggreen/30 flex items-center justify-between gap-4 text-xs">
+                <div class="flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-nggreen text-white flex items-center justify-center font-bold">✓</span>
+                  <span class="text-slate-700 dark:text-slate-200">
+                    <strong>Fact-Checked by Liberal Reporters Standards Desk.</strong> Spot an error? <a href="#contact" class="underline font-semibold text-nggreen dark:text-emerald-400">Request a correction</a>.
+                  </span>
+                </div>
+              </div>
+
+              <!-- Related Stories -->
+              <section class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800">
+                <h2 class="font-editorial font-bold text-2xl text-navy dark:text-white mb-5">Related Stories</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  ${related.map(rel => `
+                    <a href="#article/${rel.slug}" class="p-4 rounded-xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-slate-800 hover:border-gold transition block">
+                      <span class="text-[10px] font-bold uppercase text-nggreen dark:text-emerald-400">${rel.category} • ${rel.state}</span>
+                      <h3 class="font-editorial font-bold text-base text-navy dark:text-white mt-1 leading-snug">${rel.title}</h3>
+                    </a>
+                  `).join("")}
+                </div>
+              </section>
+
+              <!-- Reader Comments Section -->
+              <section class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 space-y-6">
+                <h2 class="font-editorial font-bold text-2xl text-navy dark:text-white">
+                  Reader Conversation (${articleComments.length})
+                </h2>
+
+                <form onsubmit="handleAddComment(event, '${article.id}')" class="bg-slate-50 dark:bg-navy rounded-2xl p-5 border border-slate-200 dark:border-slate-800 space-y-3">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <input type="text" id="comment-author" required placeholder="Your Name & City (e.g. Tolu, Ibadan)"
+                      class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-navy-card border border-slate-300 dark:border-slate-700 text-sm" />
+                    <span class="text-xs text-slate-500 flex items-center">Comments are moderated under our community guidelines.</span>
+                  </div>
+                  <textarea id="comment-text" rows="3" required placeholder="Share your constructive perspective on this report..."
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-navy-card border border-slate-300 dark:border-slate-700 text-sm"></textarea>
+                  <button type="submit" class="px-5 py-2.5 rounded-xl bg-navy dark:bg-gold text-white dark:text-navy font-bold text-xs sm:text-sm hover:opacity-90 transition">
+                    Post Comment
+                  </button>
+                </form>
+
+                <div class="space-y-4">
+                  ${articleComments.length > 0 ? articleComments.map(c => `
+                    <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy/50">
+                      <div class="flex items-center justify-between text-xs mb-1.5">
+                        <strong class="text-navy dark:text-gold">${escapeHtml(c.name)}</strong>
+                        <span class="text-slate-400">${escapeHtml(c.time)}</span>
+                      </div>
+                      <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${escapeHtml(c.text)}</p>
+                    </div>
+                  `).join("") : `<p class="text-sm text-slate-500">Be the first reader to weigh in on this report.</p>`}
+                </div>
+              </section>
+
+              <!-- More From Liberal Reporters -->
+              <section class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800">
+                <h2 class="font-editorial font-bold text-2xl text-navy dark:text-white mb-5">More from Liberal Reporters</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  ${moreFromLR.map(m => renderArticleCard(m, true)).join("")}
+                </div>
+              </section>
+            </article>
+
+            <!-- Sidebar -->
+            <div class="lg:col-span-4">
+              ${renderTrendingSidebar()}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function adjustArticleFont(delta) {
+      STATE.articleFontSize = Math.min(23, Math.max(15, STATE.articleFontSize + delta));
+      const el = document.getElementById("article-reading-body");
+      if (el) el.style.fontSize = STATE.articleFontSize + "px";
+      showToast(`Reading font size: ${STATE.articleFontSize}px`);
+    }
+
+    function copyArticleLink() {
+      const temp = document.createElement("input");
+      temp.value = window.location.href;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand("copy");
+      document.body.removeChild(temp);
+      showToast("Article link copied to clipboard");
+    }
+
+    function handleAddComment(e, articleId) {
+      e.preventDefault();
+      const author = document.getElementById("comment-author").value.trim();
+      const text = document.getElementById("comment-text").value.trim();
+      if (!author || !text) return;
+      if (!STATE.comments[articleId]) STATE.comments[articleId] = [];
+      STATE.comments[articleId].unshift({
+        name: author,
+        time: "Just now",
+        text
+      });
+      localStorage.setItem("lr_comments", JSON.stringify(STATE.comments));
+      showToast("Your comment has been published");
+      routeHandler(true);
+    }
+
+    function injectArticleSchema(article) {
+      const schemaEl = document.getElementById("dynamic-jsonld");
+      if (!schemaEl) return;
+      schemaEl.textContent = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": article.title,
+        "description": article.subheadline,
+        "articleSection": article.category,
+        "author": {
+          "@type": "Person",
+          "name": article.author
+        },
+        "publisher": {
+          "@type": "NewsMediaOrganization",
+          "name": "LIBERAL REPORTERS"
+        }
+      });
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 4: OPINION & EDITORIAL PAGE
+     * ============================================================================
+     */
+    function renderOpinionPage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+          <div class="bg-navy text-white rounded-3xl p-8 sm:p-10 border border-gold/30">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gold">The Editorial Board</span>
+            <h1 class="font-editorial font-extrabold text-3xl sm:text-5xl mt-2 mb-4">Opinion, Essays & Public Debate</h1>
+            <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
+              Rigorous commentary on governance, economic reform, Yoruba cultural renaissance, and Nigeria’s democratic future. Views expressed by columnists belong to their authors.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            ${OPINIONS.map(op => {
+              const linked = ARTICLES.find(a => a.id === op.articleId) || ARTICLES[0];
+              return `
+                <article class="bg-white dark:bg-navy-card rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-7 flex flex-col justify-between space-y-6 shadow-xs">
+                  <div class="space-y-4">
+                    <div class="flex items-center gap-3.5 pb-4 border-b border-slate-100 dark:border-slate-800">
+                      <div class="w-14 h-14 rounded-full bg-navy text-gold font-extrabold flex items-center justify-center text-lg shrink-0">
+                        ${op.initials}
+                      </div>
+                      <div>
+                        <h2 class="font-bold text-base text-navy dark:text-white">${op.columnist}</h2>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">${op.role}</p>
+                      </div>
+                    </div>
+                    <h3 class="font-editorial font-bold text-2xl text-navy dark:text-white leading-snug">
+                      <a href="#article/${linked.slug}" class="hover:text-gold transition">“${op.title}”</a>
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                      ${op.excerpt}
+                    </p>
+                  </div>
+                  <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+                    <span class="text-xs text-slate-400">${op.readTime}</span>
+                    <a href="#article/${linked.slug}" class="text-xs font-bold text-navy dark:text-gold hover:underline">Read Full Essay →</a>
+                  </div>
+                </article>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 5: VIDEO & MULTIMEDIA PAGE (Featured Player + Video Grid)
+     * ============================================================================
+     */
+    function renderVideoPage(queryParams) {
+      const playParam = queryParams.get("play");
+      if (playParam && VIDEOS.some(v => v.id === playParam)) {
+        STATE.activeVideoId = playParam;
+      }
+      const activeVideo = VIDEOS.find(v => v.id === STATE.activeVideoId) || VIDEOS[0];
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-nggreen dark:text-emerald-400">LRTV Broadcast Studio</span>
+              <h1 class="font-editorial font-extrabold text-3xl sm:text-4xl text-navy dark:text-white mt-1">Video & Multimedia Reports</h1>
+            </div>
+            <span class="text-xs text-slate-500">Low-bandwidth adaptive streaming enabled</span>
+          </div>
+
+          <!-- Featured Interactive Video Player -->
+          <div class="bg-navy text-white rounded-3xl overflow-hidden border border-slate-800 shadow-xl grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-8 bg-black relative min-h-[280px] sm:min-h-[380px] flex flex-col justify-between p-6 sm:p-8"
+                 style="background: radial-gradient(circle at 30% 30%, #163A6B 0%, #071324 100%);">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider">● Now Playing</span>
+                <span class="text-xs font-mono text-gold">${activeVideo.duration} HD</span>
+              </div>
+
+              <div class="my-auto text-center space-y-4 max-w-xl mx-auto">
+                <button type="button" onclick="showToast('Playing LRTV Broadcast: ${escapeHtml(activeVideo.title)}')"
+                  class="w-18 h-18 mx-auto rounded-full bg-gold hover:bg-gold-light text-navy flex items-center justify-center shadow-2xl transition transform hover:scale-105">
+                  <svg class="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+                <p class="font-editorial text-xl sm:text-2xl font-bold leading-snug">${activeVideo.title}</p>
+              </div>
+
+              <!-- Simulated Broadcast Scrubber -->
+              <div class="space-y-2">
+                <div class="w-full h-1.5 bg-white/20 rounded-full overflow-hidden">
+                  <div class="w-1/3 h-full bg-gold rounded-full"></div>
+                </div>
+                <div class="flex justify-between text-[11px] text-slate-300 font-mono">
+                  <span>02:48 / ${activeVideo.duration}</span>
+                  <span>Audio: English / Yoruba Subtitles</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 p-6 sm:p-8 flex flex-col justify-between space-y-6 bg-navy-card">
+              <div class="space-y-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-gold">${activeVideo.category}</span>
+                <h2 class="font-editorial font-bold text-xl leading-snug">${activeVideo.title}</h2>
+                <p class="text-sm text-slate-300 leading-relaxed">${activeVideo.summary}</p>
+              </div>
+              <div class="p-4 rounded-xl bg-navy/80 border border-white/10 space-y-2">
+                <p class="text-xs font-bold uppercase tracking-wider text-emerald-400">Broadcast Transcript Highlights</p>
+                <p class="text-xs text-slate-300 leading-relaxed">${activeVideo.transcript}</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video Playlist Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            ${VIDEOS.map(v => `
+              <button type="button" onclick="selectVideo('${v.id}')"
+                class="text-left rounded-2xl border p-4 transition flex flex-col justify-between space-y-3 ${
+                  v.id === activeVideo.id
+                    ? 'bg-navy text-white border-gold ring-2 ring-gold'
+                    : 'bg-white dark:bg-navy-card border-slate-200 dark:border-slate-800 hover:border-gold'
+                }">
+                <div class="space-y-2">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-bold text-nggreen dark:text-emerald-400">${v.category}</span>
+                    <span class="font-mono opacity-75">${v.duration}</span>
+                  </div>
+                  <h3 class="font-editorial font-bold text-base leading-snug">${v.title}</h3>
+                </div>
+                <p class="text-xs opacity-70">${v.views} • ${v.date}</p>
+              </button>
+            `).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    function selectVideo(id) {
+      STATE.activeVideoId = id;
+      routeHandler(true);
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 6: ABOUT US PAGE
+     * ============================================================================
+     */
+    function renderAboutPage() {
+      return `
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
+          <div class="bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-8 sm:p-12 space-y-6">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-nggreen dark:text-emerald-400">Our Story & Mandate</span>
+            <h1 class="font-editorial font-extrabold text-3xl sm:text-5xl text-navy dark:text-white leading-tight">
+              Rooted in South West Nigeria. Built for an Informed Africa.
+            </h1>
+            <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong>LIBERAL REPORTERS</strong> was founded in Ibadan and Lagos by a coalition of investigative journalists, policy editors, and digital technologists determined to elevate regional and national journalism in Nigeria. Guided by our motto—<em>“Accurate. Timely. Insightful.”</em>—we bridge grassroots community reporting across Lagos, Ogun, Oyo, Osun, Ondo, and Ekiti with rigorous national and Pan-African analysis.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+              <div class="p-6 rounded-2xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-slate-800 space-y-2">
+                <h2 class="font-editorial font-bold text-xl text-navy dark:text-gold">Our Mission</h2>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  To empower citizens, entrepreneurs, and policymakers with verified, non-partisan, and deeply contextual journalism that holds public institutions accountable and spotlights innovation.
+                </p>
+              </div>
+              <div class="p-6 rounded-2xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-slate-800 space-y-2">
+                <h2 class="font-editorial font-bold text-xl text-navy dark:text-gold">Our Vision</h2>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  To stand as West Africa’s most trusted digital newsroom—setting the benchmark for editorial integrity, low-data accessibility, and constructive public discourse.
+                </p>
+              </div>
+            </div>
+
+            <!-- 3-Tier Coverage Focus -->
+            <div class="pt-6 space-y-4">
+              <h2 class="font-editorial font-bold text-2xl text-navy dark:text-white">Three-Tier Editorial Focus</h2>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="p-5 rounded-2xl border-t-4 border-nggreen bg-slate-50 dark:bg-navy">
+                  <h3 class="font-bold text-base text-navy dark:text-white mb-1">1. South West Nigeria</h3>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">Granular statehouse, municipal, agricultural, educational, and infrastructure coverage across all six South West states.</p>
+                </div>
+                <div class="p-5 rounded-2xl border-t-4 border-gold bg-slate-50 dark:bg-navy">
+                  <h3 class="font-bold text-base text-navy dark:text-white mb-1">2. Federal Republic of Nigeria</h3>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">In-depth reporting on monetary policy, National Assembly legislation, judiciary rulings, energy transition, and national security.</p>
+                </div>
+                <div class="p-5 rounded-2xl border-t-4 border-navy dark:border-white bg-slate-50 dark:bg-navy">
+                  <h3 class="font-bold text-base text-navy dark:text-white mb-1">3. Pan-African & Diaspora</h3>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">ECOWAS regional trade corridors, AfCFTA industrial integration, and stories connecting the global Nigerian diaspora.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 7: OUR TEAM / EDITORIAL BOARD PAGE
+     * ============================================================================
+     */
+    function renderTeamPage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+          <div class="max-w-3xl">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-nggreen dark:text-emerald-400">Newsroom Leadership</span>
+            <h1 class="font-editorial font-extrabold text-3xl sm:text-4xl text-navy dark:text-white mt-1">Editorial Board & Senior Editors</h1>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2">
+              Meet the editors, bureau chiefs, and correspondents upholding Liberal Reporters’ standards across Lagos, Ibadan, Abeokuta, Osogbo, Akure, Ado-Ekiti, and Abuja.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${TEAM_MEMBERS.map(member => `
+              <div class="bg-white dark:bg-navy-card rounded-2xl border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between space-y-4 shadow-xs">
+                <div class="space-y-4">
+                  <div class="flex items-center gap-4">
+                    <div class="w-16 h-16 rounded-2xl bg-navy text-gold font-editorial font-extrabold text-xl flex items-center justify-center shrink-0">
+                      ${member.initials}
+                    </div>
+                    <div>
+                      <h2 class="font-editorial font-bold text-xl text-navy dark:text-white">${member.name}</h2>
+                      <p class="text-xs font-bold text-nggreen dark:text-emerald-400">${member.role}</p>
+                      <p class="text-[11px] text-slate-400 mt-0.5">${member.location}</p>
+                    </div>
+                  </div>
+                  <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${member.bio}</p>
+                </div>
+                <div class="pt-3 border-t border-slate-100 dark:border-slate-800 text-xs font-semibold text-slate-500">
+                  Beat: ${member.beat}
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 8: CONTACT US PAGE
+     * ============================================================================
+     */
+    function renderContactPage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 space-y-6">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-widest text-nggreen dark:text-emerald-400">Get In Touch</span>
+                <h1 class="font-editorial font-extrabold text-3xl sm:text-4xl text-navy dark:text-white mt-1">Contact Our Newsroom</h1>
+                <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                  Reach our editors for press releases, correction requests, syndication inquiries, or bureau assistance.
+                </p>
+              </div>
+
+              <div class="bg-white dark:bg-navy-card rounded-2xl border border-slate-200 dark:border-slate-800 p-6 space-y-4 text-sm">
+                <div>
+                  <h2 class="font-bold text-navy dark:text-gold">Ibadan Editorial Headquarters</h2>
+                  <p class="text-slate-600 dark:text-slate-300">14 Awolowo Avenue, Old Bodija, Ibadan, Oyo State, Nigeria</p>
+                </div>
+                <div>
+                  <h2 class="font-bold text-navy dark:text-gold">Lagos Commercial & Metro Bureau</h2>
+                  <p class="text-slate-600 dark:text-slate-300">42 Oba Akran Avenue, Ikeja Industrial Estate, Lagos</p>
+                </div>
+                <div class="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-1">
+                  <p><strong>Editorial Desk:</strong> newsroom@liberalreporters.ng</p>
+                  <p><strong>Corrections & Ombudsman:</strong> standards@liberalreporters.ng</p>
+                  <p><strong>Telephone:</strong> +234 (0) 809 442 1900</p>
+                </div>
+              </div>
+
+              <!-- Styled Vector Map Placeholder -->
+              <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-navy text-white p-6 space-y-2">
+                <div class="flex items-center justify-between text-xs text-gold font-bold uppercase tracking-wider">
+                  <span>South West Bureau Network</span>
+                  <span>6°36'N 3°21'E • 7°25'N 3°54'E</span>
+                </div>
+                <svg viewBox="0 0 400 150" class="w-full h-32 rounded-xl bg-navy-dark">
+                  <path d="M20 120 Q 120 40, 220 75 T 380 35" fill="none" stroke="#D4A017" stroke-width="3" stroke-dasharray="6 4"/>
+                  <circle cx="95" cy="88" r="7" fill="#008751"/>
+                  <text x="108" y="92" fill="#FFFFFF" font-size="11" font-weight="bold">Ikeja, Lagos</text>
+                  <circle cx="235" cy="70" r="7" fill="#D4A017"/>
+                  <text x="248" y="74" fill="#FFFFFF" font-size="11" font-weight="bold">Bodija, Ibadan</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
+              <h2 class="font-editorial font-bold text-2xl text-navy dark:text-white mb-5">Send a Direct Message</h2>
+              <form onsubmit="handleGenericForm(event, 'Message received by Liberal Reporters Newsdesk. We will respond within 24 hours.')" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold uppercase mb-1.5">Full Name</label>
+                    <input type="text" required placeholder="Oluwaseun Martins" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold uppercase mb-1.5">Email Address</label>
+                    <input type="email" required placeholder="seun@organisation.ng" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase mb-1.5">Department</label>
+                  <select class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm">
+                    <option>Editorial & Press Releases</option>
+                    <option>Corrections & Fact-Check Desk</option>
+                    <option>Syndication & Licensing</option>
+                    <option>Technical Support</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase mb-1.5">Message</label>
+                  <textarea rows="5" required placeholder="How can our newsroom assist you?" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm"></textarea>
+                </div>
+                <button type="submit" class="px-6 py-3 rounded-xl bg-navy dark:bg-gold text-white dark:text-navy font-extrabold text-sm hover:opacity-90 transition">
+                  Send Message →
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 9: ADVERTISE WITH US PAGE
+     * ============================================================================
+     */
+    function renderAdvertisePage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
+          <div class="bg-navy text-white rounded-3xl p-8 sm:p-10 border border-gold/40 space-y-4">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gold">Commercial Partnerships</span>
+            <h1 class="font-editorial font-extrabold text-3xl sm:text-5xl">Advertise With Liberal Reporters</h1>
+            <p class="text-slate-300 max-w-3xl text-base sm:text-lg leading-relaxed">
+              Connect your brand with decision-makers, executives, entrepreneurs, and households across Lagos, Ogun, Oyo, Osun, Ondo, Ekiti, and the Nigerian diaspora.
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                <p class="font-editorial text-2xl sm:text-3xl font-extrabold text-gold">1.4M+</p>
+                <p class="text-xs text-slate-300">Monthly Unique Readers</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                <p class="font-editorial text-2xl sm:text-3xl font-extrabold text-gold">68%</p>
+                <p class="text-xs text-slate-300">South West Core Audience</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                <p class="font-editorial text-2xl sm:text-3xl font-extrabold text-gold">85K+</p>
+                <p class="text-xs text-slate-300">Daily Newsletter Subscribers</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                <p class="font-editorial text-2xl sm:text-3xl font-extrabold text-gold">4m 40s</p>
+                <p class="text-xs text-slate-300">Average Engaged Session</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-6 space-y-4">
+              <h2 class="font-editorial font-bold text-2xl text-navy dark:text-white">High-Impact Ad Placements</h2>
+              <div class="space-y-3">
+                <div class="p-5 rounded-2xl bg-white dark:bg-navy-card border border-slate-200 dark:border-slate-800">
+                  <h3 class="font-bold text-navy dark:text-gold">1. Top Leaderboard Banner (728×90 / Mobile 320×50)</h3>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">Prime above-the-fold visibility across every homepage and article view.</p>
+                </div>
+                <div class="p-5 rounded-2xl bg-white dark:bg-navy-card border border-slate-200 dark:border-slate-800">
+                  <h3 class="font-bold text-navy dark:text-gold">2. Editorial Sidebar MPU (300×250)</h3>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">High-CTR sticky placement beside Trending and Most Read stories.</p>
+                </div>
+                <div class="p-5 rounded-2xl bg-white dark:bg-navy-card border border-slate-200 dark:border-slate-800">
+                  <h3 class="font-bold text-navy dark:text-gold">3. Sponsored Branded Features & Morning Briefing</h3>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">Clearly labeled native thought-leadership articles and newsletter sponsorships.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
+              <h2 class="font-editorial font-bold text-2xl text-navy dark:text-white mb-4">Request 2026/2027 Media Kit & Rate Card</h2>
+              <form onsubmit="handleGenericForm(event, 'Rate card request submitted! Our Lagos & Ibadan commercial team will email the PDF media kit shortly.')" class="space-y-4">
+                <input type="text" required placeholder="Company / Agency Name" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm" />
+                <input type="email" required placeholder="Work Email Address" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm" />
+                <select class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm">
+                  <option>Display Banners (Leaderboard / MPU)</option>
+                  <option>Sponsored Feature / Press Release</option>
+                  <option>Newsletter Sponsorship</option>
+                  <option>Full Multi-Channel Campaign</option>
+                </select>
+                <textarea rows="3" placeholder="Campaign timeline or target states (e.g. Lagos, Oyo, Ogun)..." class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm"></textarea>
+                <button type="submit" class="w-full py-3 rounded-xl bg-gold text-navy font-extrabold text-sm hover:bg-gold-light transition">
+                  Download Media Kit & Request Rates
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 10: SUBMIT A STORY / TIP-OFF PAGE
+     * ============================================================================
+     */
+    function renderSubmitTipPage() {
+      return `
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-10 shadow-sm space-y-6">
+            <div class="space-y-2">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950 text-nggreen dark:text-emerald-400 text-xs font-extrabold uppercase tracking-wider">
+                🔒 Encrypted Newsroom Intake
+              </span>
+              <h1 class="font-editorial font-extrabold text-3xl sm:text-4xl text-navy dark:text-white">Submit a Story or Confidential Tip-Off</h1>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                Have credible information about public accountability, community infrastructure, corruption, or breaking events in South West Nigeria or nationwide? Share it safely with our investigative desk.
+              </p>
+            </div>
+
+            <form onsubmit="handleTipSubmission(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase mb-1.5">State / Location</label>
+                  <select id="tip-state" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm">
+                    <option>Lagos State</option>
+                    <option>Ogun State</option>
+                    <option>Oyo State</option>
+                    <option>Osun State</option>
+                    <option>Ondo State</option>
+                    <option>Ekiti State</option>
+                    <option>Abuja / Other Nigerian State</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase mb-1.5">Story Category</label>
+                  <select class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm">
+                    <option>Public Accountability & Governance</option>
+                    <option>Community Infrastructure & Utilities</option>
+                    <option>Security & Emergency Alert</option>
+                    <option>Education & Healthcare</option>
+                    <option>Business & Labour</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase mb-1.5">Headline or Summary of Tip</label>
+                <input type="text" required placeholder="Briefly describe what happened, where, and when..." class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase mb-1.5">Detailed Account & Verifiable Evidence</label>
+                <textarea rows="5" required placeholder="Include names of agencies, dates, document references, or eyewitness details..." class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm"></textarea>
+              </div>
+
+              <div class="p-4 rounded-xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-slate-800 space-y-3">
+                <label class="flex items-center gap-2.5 text-sm font-semibold cursor-pointer">
+                  <input type="checkbox" id="tip-anon" class="w-4 h-4 accent-nggreen" />
+                  <span>Submit anonymously (do not record my contact details)</span>
+                </label>
+                <input type="text" placeholder="Optional: Your Phone / WhatsApp / Signal or Email for follow-up" class="w-full px-3.5 py-2.5 rounded-lg bg-white dark:bg-navy-card border border-slate-300 dark:border-slate-700 text-xs" />
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-nggreen hover:bg-nggreen-light text-white font-extrabold text-sm transition shadow-md">
+                Transmit Tip Securely to Editors
+              </button>
+            </form>
+
+            <div id="tip-receipt" class="hidden p-5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 border border-nggreen text-sm space-y-1">
+              <p class="font-bold text-nggreen dark:text-emerald-400">✓ Tip Logged Successfully</p>
+              <p id="tip-receipt-code" class="font-mono text-xs"></p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleTipSubmission(e) {
+      e.preventDefault();
+      const refCode = "LR-TIP-" + Math.floor(100000 + Math.random() * 900000);
+      const box = document.getElementById("tip-receipt");
+      document.getElementById("tip-receipt-code").textContent = `Reference ID: ${refCode} • Assigned to South West Verification Desk.`;
+      box.classList.remove("hidden");
+      showToast("Tip-off received securely (" + refCode + ")");
+      e.target.reset();
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 11: SEARCH RESULTS PAGE
+     * ============================================================================
+     */
+    function renderSearchResultsPage(queryParams) {
+      const q = (queryParams.get("q") || "").trim();
+      const lower = q.toLowerCase();
+      const results = q
+        ? ARTICLES.filter(a =>
+            a.title.toLowerCase().includes(lower) ||
+            a.subheadline.toLowerCase().includes(lower) ||
+            a.excerpt.toLowerCase().includes(lower) ||
+            a.state.toLowerCase().includes(lower) ||
+            a.category.toLowerCase().includes(lower) ||
+            a.author.toLowerCase().includes(lower)
+          )
+        : ARTICLES;
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+          <div class="bg-white dark:bg-navy-card rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 space-y-4">
+            <h1 class="font-editorial font-extrabold text-2xl sm:text-3xl text-navy dark:text-white">
+              ${q ? `Search Results for “${escapeHtml(q)}”` : "Search Liberal Reporters Archive"}
+            </h1>
+            <form onsubmit="handlePageSearch(event)" class="flex flex-col sm:flex-row gap-3 max-w-2xl">
+              <input type="search" id="page-search-input" value="${escapeHtml(q)}" placeholder="Enter keywords, state (e.g. Oyo, Lagos), or author..."
+                class="flex-1 px-4 py-3 rounded-xl bg-slate-50 dark:bg-navy border border-slate-300 dark:border-slate-700 text-sm" />
+              <button type="submit" class="px-6 py-3 rounded-xl bg-navy dark:bg-gold text-white dark:text-navy font-bold text-sm">Search</button>
+            </form>
+            <p class="text-xs text-slate-500">Showing ${results.length} verified report(s)</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${results.map(art => renderArticleCard(art)).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    function handlePageSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById("page-search-input").value.trim();
+      window.location.hash = `#search?q=${encodeURIComponent(q)}`;
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 12: LEGAL & EDITORIAL STANDARDS PAGES (Privacy, Terms, Editorial Policy)
+     * ============================================================================
+     */
+    function renderLegalPage(type) {
+      const docs = {
+        privacy: {
+          title: "Privacy Policy (NDPR Compliant)",
+          updated: "Effective Date: January 1, 2026",
+          sections: [
+            {
+              h: "1. Commitment to Data Protection",
+              p: "Liberal Reporters Media Limited complies strictly with the Nigeria Data Protection Regulation (NDPR) and international digital privacy standards. We collect minimal personal information—only what you voluntarily provide when subscribing to our Morning Briefing newsletter, posting a reader comment, or submitting a news tip."
+            },
+            {
+              h: "2. Local Browser Storage & Low-Data Preferences",
+              p: "To ensure fast loading on Nigerian mobile networks, your Dark Mode setting, Low-Data Mode toggle, and Saved Reading List are stored locally on your device via browser localStorage and are never sold to third-party data brokers."
+            },
+            {
+              h: "3. Whistleblower & Source Confidentiality",
+              p: "Tips submitted anonymously through our Submit a Story portal strip metadata and IP identifiers prior to editorial review."
+            }
+          ]
+        },
+        terms: {
+          title: "Terms of Use",
+          updated: "Effective Date: January 1, 2026",
+          sections: [
+            {
+              h: "1. Intellectual Property & Fair Dealing",
+              p: "All original articles, photographs, graphics, LRTV video documentaries, and the Liberal Reporters emblem are protected under Nigerian copyright law. Brief excerpts may be quoted with clear attribution and a direct link back to Liberal Reporters."
+            },
+            {
+              h: "2. Community Commenting Standards",
+              p: "We welcome vigorous, respectful civic debate. Hate speech, ethnic incitement, defamation, spam, and personal threats are strictly prohibited and removed by our moderators."
+            }
+          ]
+        },
+        "editorial-policy": {
+          title: "Editorial & Fact-Checking Policy",
+          updated: "Approved by the Liberal Reporters Editorial Board",
+          sections: [
+            {
+              h: "1. Accuracy, Fairness & Two-Source Verification",
+              p: "Every investigative claim and breaking report undergoes multi-tier editorial verification. We seek comment from all subjects of critical reporting prior to publication."
+            },
+            {
+              h: "2. Strict Firewall Between News & Advertising",
+              p: "Commercial sponsors have zero influence over editorial headlines or newsroom assignments. All sponsored content is clearly labeled 'Advertisement' or 'Sponsored'."
+            },
+            {
+              h: "3. Prompt & Transparent Corrections",
+              p: "When an error occurs, we correct it promptly and append a transparent editor’s note explaining what was updated."
+            }
+          ]
+        }
+      };
+
+      const doc = docs[type] || docs["editorial-policy"];
+      return `
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-8 sm:p-12 space-y-6">
+            <div class="border-b border-slate-200 dark:border-slate-800 pb-5">
+              <span class="text-xs font-extrabold uppercase tracking-widest text-gold">Standards & Governance</span>
+              <h1 class="font-editorial font-extrabold text-3xl sm:text-4xl text-navy dark:text-white mt-1">${doc.title}</h1>
+              <p class="text-xs text-slate-500 mt-1">${doc.updated}</p>
+            </div>
+            <div class="space-y-6">
+              ${doc.sections.map(s => `
+                <div class="space-y-2">
+                  <h2 class="font-editorial font-bold text-xl text-navy dark:text-gold">${s.h}</h2>
+                  <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">${s.p}</p>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * PAGE 13: CUSTOM 404 PAGE
+     * ============================================================================
+     */
+    function render404Page() {
+      return `
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+          <div class="bg-white dark:bg-navy-card rounded-3xl border border-slate-200 dark:border-slate-800 p-8 sm:p-14 shadow-sm space-y-5">
+            <span class="inline-block px-3 py-1 rounded-full bg-gold/20 text-navy dark:text-gold font-extrabold text-xs uppercase tracking-widest">
+              Archive Error 404
+            </span>
+            <h1 class="font-editorial font-extrabold text-4xl sm:text-6xl text-navy dark:text-white">
+              Page Not Found in Our Archives
+            </h1>
+            <p class="text-slate-600 dark:text-slate-300 text-base max-w-xl mx-auto leading-relaxed">
+              The dispatch or section link you followed may have been moved or retired. Return to our front page for live reporting from South West Nigeria and beyond.
+            </p>
+            <div class="pt-4 flex flex-wrap items-center justify-center gap-3">
+              <a href="#home" class="px-6 py-3 rounded-xl bg-navy dark:bg-gold text-white dark:text-navy font-extrabold text-sm hover:opacity-90 transition">
+                ← Back to Front Page
+              </a>
+              <a href="#category/southwest" class="px-6 py-3 rounded-xl border border-slate-300 dark:border-slate-700 font-bold text-sm hover:border-gold transition">
+                Explore South West News
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * CLIENT-SIDE SPA ROUTER & HELPERS
+     * ============================================================================
+     */
+    function routeHandler(preserveScroll = false) {
+      const rawHash = window.location.hash.replace(/^#/, "") || "home";
+      const [pathPart, queryPart] = rawHash.split("?");
+      const queryParams = new URLSearchParams(queryPart || "");
+      const segments = pathPart.split("/");
+      const route = segments[0].toLowerCase();
+
+      const mainEl = document.getElementById("main-content");
+
+      // Highlight active nav link
+      document.querySelectorAll(".nav-link").forEach(link => {
+        const navKey = link.getAttribute("data-nav");
+        const isActive = (route === "home" && navKey === "home") ||
+                         (route === "category" && segments[1] === navKey) ||
+                         (route === navKey);
+        link.classList.toggle("bg-navy", isActive);
+        link.classList.toggle("text-gold", isActive);
+        link.classList.toggle("dark:bg-gold", isActive);
+        link.classList.toggle("dark:text-navy", isActive);
+      });
+
+      if (route === "" || route === "home") {
+        mainEl.innerHTML = renderHomePage();
+      } else if (route === "category") {
+        mainEl.innerHTML = renderCategoryPage(segments[1] || "news", queryParams);
+      } else if (route === "article") {
+        mainEl.innerHTML = renderSingleArticlePage(segments[1] || "");
+      } else if (route === "opinion") {
+        mainEl.innerHTML = renderOpinionPage();
+      } else if (route === "video") {
+        mainEl.innerHTML = renderVideoPage(queryParams);
+      } else if (route === "about") {
+        mainEl.innerHTML = renderAboutPage();
+      } else if (route === "team") {
+        mainEl.innerHTML = renderTeamPage();
+      } else if (route === "contact") {
+        mainEl.innerHTML = renderContactPage();
+      } else if (route === "advertise") {
+        mainEl.innerHTML = renderAdvertisePage();
+      } else if (route === "submit-tip") {
+        mainEl.innerHTML = renderSubmitTipPage();
+      } else if (route === "search") {
+        mainEl.innerHTML = renderSearchResultsPage(queryParams);
+      } else if (["privacy", "terms", "editorial-policy"].includes(route)) {
+        mainEl.innerHTML = renderLegalPage(route);
+      } else {
+        mainEl.innerHTML = render404Page();
+      }
+
+      if (!preserveScroll) {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+
+    function handleNewsletterSignup(e) {
+      e.preventDefault();
+      const input = document.getElementById("newsletter-email");
+      showToast(`Subscribed ${input.value} to The Morning Briefing!`);
+      input.value = "";
+    }
+
+    function handleGenericForm(e, msg) {
+      e.preventDefault();
+      showToast(msg);
+      e.target.reset();
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // Boot Application
+    window.addEventListener("DOMContentLoaded", initApp);
+  </script>
+</body>
+</html>
