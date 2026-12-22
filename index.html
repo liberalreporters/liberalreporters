@@ -8,51 +8,18 @@
   <meta name="keywords" content="Liberal Reporters, Nigeria News, South West Nigeria, Lagos, Ogun, Oyo, Osun, Ondo, Ekiti, Ibadan, Nigerian Politics, Nigerian Economy, African News" />
   <meta name="author" content="Liberal Reporters Editorial Board" />
   <meta name="theme-color" content="#0B1F3A" />
+  <link rel="canonical" href="https://www.liberalreporters.com.ng/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230B1F3A'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23D4A017'%3ELR%3C/text%3E%3C/svg%3E" />
 
   <!-- Open Graph / Social Meta -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="LIBERAL REPORTERS" />
+  <meta property="og:url" content="https://www.liberalreporters.com.ng/" />
   <meta property="og:title" content="LIBERAL REPORTERS — Accurate. Timely. Insightful." />
   <meta property="og:description" content="Authoritative news, investigative journalism, business intelligence, and regional coverage from South West Nigeria and across Africa." />
 
-  <!-- Google Fonts: Playfair Display (Editorial Serif) & Inter (Clean Sans-Serif) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            navy: {
-              DEFAULT: '#0B1F3A',
-              light: '#143159',
-              dark: '#071324',
-              card: '#0F2647'
-            },
-            gold: {
-              DEFAULT: '#D4A017',
-              light: '#E6B83A',
-              dark: '#B3850E'
-            },
-            nggreen: {
-              DEFAULT: '#008751',
-              light: '#00A865'
-            },
-            paper: '#F5F6F8'
-          },
-          fontFamily: {
-            serif: ['"Playfair Display"', 'Georgia', 'serif'],
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
-          }
-        }
-      }
-    };
-  </script>
+  <!-- Locally compiled Tailwind CSS; no CDN is required at runtime. -->
+  <link rel="stylesheet" href="./tailwind.css" />
 
   <style>
     /* Editorial Typography & Custom Scrollbar */
@@ -146,7 +113,7 @@
     "@type": "NewsMediaOrganization",
     "name": "LIBERAL REPORTERS",
     "slogan": "Accurate. Timely. Insightful.",
-    "url": "https://liberalreporters.ng",
+    "url": "https://www.liberalreporters.com.ng",
     "areaServed": ["South West Nigeria", "Nigeria", "Africa"],
     "foundingLocation": {
       "@type": "Place",
@@ -166,7 +133,7 @@
   <div class="bg-navy text-slate-200 text-xs border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center space-x-3 sm:space-x-4">
-        <span id="live-date-wat" class="font-medium text-slate-300">Thursday, December 3, 2026 • Lagos (WAT)</span>
+        <span id="live-date-wat" class="font-medium text-slate-300">Loading current date… • Lagos (WAT)</span>
         <span class="hidden md:inline-flex items-center gap-1.5 text-emerald-400 font-medium">
           <span class="w-1.5 h-1.5 rounded-full bg-nggreen animate-pulse"></span>
           South West Bureau Active
@@ -492,7 +459,7 @@
           <div class="text-xs text-slate-400 space-y-1">
             <p><strong class="text-slate-200">Lagos Bureau:</strong> 42 Oba Akran Avenue, Ikeja, Lagos</p>
             <p><strong class="text-slate-200">Ibadan Headquarters:</strong> 14 Awolowo Avenue, Old Bodija, Ibadan, Oyo State</p>
-            <p><strong class="text-slate-200">Newsdesk:</strong> newsroom@liberalreporters.ng • +234 (0) 809 442 1900</p>
+            <p><strong class="text-slate-200">Newsdesk:</strong> newsroom@liberalreporters.com.ng • +234 (0) 809 442 1900</p>
           </div>
         </div>
 
@@ -1058,16 +1025,42 @@
      * APPLICATION STATE (Persisted in localStorage)
      * ============================================================================
      */
+    function readJsonStorage(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (_) {
+        return fallback;
+      }
+    }
+
+    function writeStorage(key, value) {
+      try {
+        localStorage.setItem(key, typeof value === "string" ? value : JSON.stringify(value));
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function readStorage(key, fallback = "") {
+      try {
+        return localStorage.getItem(key) ?? fallback;
+      } catch (_) {
+        return fallback;
+      }
+    }
+
     const STATE = {
-      bookmarks: JSON.parse(localStorage.getItem("lr_bookmarks") || '["lr-101","lr-105"]'),
-      lowData: localStorage.getItem("lr_low_data") === "true",
-      darkMode: localStorage.getItem("lr_dark_mode") === "true",
+      bookmarks: readJsonStorage("lr_bookmarks", ["lr-101", "lr-105"]),
+      lowData: readStorage("lr_low_data") === "true",
+      darkMode: readStorage("lr_dark_mode") === "true",
       activeSwState: "All",
       activeCategoryFilter: "All",
       visibleCategoryCount: 6,
       articleFontSize: 18,
       activeVideoId: "vid-1",
-      comments: JSON.parse(localStorage.getItem("lr_comments") || JSON.stringify({
+      comments: readJsonStorage("lr_comments", {
         "lr-101": [
           {
             name: "Engr. Biodun Akinola (Ikeja)",
@@ -1080,7 +1073,7 @@
             text: "Great investigative breakdown by Liberal Reporters. Please keep tracking whether they add more Cowry card top-up booths at Oyingbo and Mile 2."
           }
         ]
-      }))
+      })
     };
 
     /**
@@ -1089,6 +1082,17 @@
      * ============================================================================
      */
     function initApp() {
+      const dateNode = document.getElementById("live-date-wat");
+      if (dateNode) {
+        dateNode.textContent = new Intl.DateTimeFormat("en-NG", {
+          weekday: "long",
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+          timeZone: "Africa/Lagos"
+        }).format(new Date()) + " • Lagos (WAT)";
+      }
+
       // Apply persisted Dark Mode
       if (STATE.darkMode) {
         document.documentElement.classList.add("dark");
@@ -1126,14 +1130,14 @@
     function toggleDarkMode() {
       STATE.darkMode = !STATE.darkMode;
       document.documentElement.classList.toggle("dark", STATE.darkMode);
-      localStorage.setItem("lr_dark_mode", STATE.darkMode);
+      writeStorage("lr_dark_mode", String(STATE.darkMode));
       showToast(STATE.darkMode ? "Dark Mode enabled for night reading" : "Light Mode restored");
     }
 
     function toggleLowDataMode() {
       STATE.lowData = !STATE.lowData;
       document.body.classList.toggle("low-data-mode", STATE.lowData);
-      localStorage.setItem("lr_low_data", STATE.lowData);
+      writeStorage("lr_low_data", String(STATE.lowData));
       const label = document.getElementById("low-data-label");
       const btn = document.getElementById("low-data-toggle");
       label.textContent = STATE.lowData ? "Low-Data: ON" : "Low-Data: OFF";
@@ -1199,7 +1203,7 @@
         STATE.bookmarks.push(articleId);
         showToast("Saved for later & offline reading");
       }
-      localStorage.setItem("lr_bookmarks", JSON.stringify(STATE.bookmarks));
+      writeStorage("lr_bookmarks", STATE.bookmarks);
       updateSavedBadge();
       renderSavedDrawerList();
       // Re-render current view subtly if needed to update bookmark button icons
@@ -2086,7 +2090,7 @@
         time: "Just now",
         text
       });
-      localStorage.setItem("lr_comments", JSON.stringify(STATE.comments));
+      writeStorage("lr_comments", STATE.comments);
       showToast("Your comment has been published");
       routeHandler(true);
     }
@@ -2379,8 +2383,8 @@
                   <p class="text-slate-600 dark:text-slate-300">42 Oba Akran Avenue, Ikeja Industrial Estate, Lagos</p>
                 </div>
                 <div class="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-1">
-                  <p><strong>Editorial Desk:</strong> newsroom@liberalreporters.ng</p>
-                  <p><strong>Corrections & Ombudsman:</strong> standards@liberalreporters.ng</p>
+                  <p><strong>Editorial Desk:</strong> newsroom@liberalreporters.com.ng</p>
+                  <p><strong>Corrections & Ombudsman:</strong> standards@liberalreporters.com.ng</p>
                   <p><strong>Telephone:</strong> +234 (0) 809 442 1900</p>
                 </div>
               </div>
